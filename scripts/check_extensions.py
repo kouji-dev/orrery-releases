@@ -10,8 +10,10 @@ import re
 import sys
 
 REQUIRED = ("id", "name", "description", "author", "source", "repository", "version")
-LISTS = ("keywords", "capabilities")
+LISTS = ("keywords", "capabilities", "groups")
 OPTIONAL = LISTS + ("kinds", "npm", "builtin", "added", "updated")
+# The lists an extension is shown in (decision 0144): Workspace, Orrery agent, or both.
+GROUPS = ("workspace", "agent")
 # Fixed set, mirrored by orrery-registry's `Kind`; a new one needs a release that reads it.
 KINDS = ("client", "provider", "session-store", "tools", "commands", "ui", "agents")
 # YYYY-MM-DD with month 01-12 and day 01-31; the day is not checked against the month.
@@ -49,6 +51,8 @@ def check(doc):
                 problems.append(f"{where}: `{key}` must be an array of non-empty strings")
         if "kinds" in e and not (isinstance(e["kinds"], list) and all(k in KINDS for k in e["kinds"])):
             problems.append(f"{where}: `kinds` must be an array of {', '.join(KINDS)}; found {e['kinds']!r}")
+        if "groups" in e and isinstance(e["groups"], list) and not all(g in GROUPS for g in e["groups"]):
+            problems.append(f"{where}: `groups` must be an array of {', '.join(GROUPS)}; found {e['groups']!r}")
         if "npm" in e and not (isinstance(e["npm"], str) and e["npm"].strip()):
             problems.append(f"{where}: `npm` must be a non-empty string, the npm package name")
         if "builtin" in e and not isinstance(e["builtin"], bool):
@@ -92,6 +96,8 @@ def self_test():
     bad = dict(good["extensions"][0], source="pypi:a", version="latest")
     assert any("`source`" in p for p in check({"schema": 1, "extensions": [bad]}))
     one = good["extensions"][0]
+    assert check({"schema": 1, "extensions": [dict(one, groups=["workspace"])]}) == []
+    assert any("`groups`" in p for p in check({"schema": 1, "extensions": [dict(one, groups=["desk"])]}))
     rich = dict(one, kinds=["client", "agents"], npm="orrery-ext-a", builtin=True,
                 added="2026-10-01", updated="2026-11-01")
     assert check({"schema": 1, "extensions": [rich]}) == [], check({"schema": 1, "extensions": [rich]})
