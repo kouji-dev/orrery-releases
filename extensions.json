@@ -365,6 +365,158 @@
       "builtin": true,
       "added": "2026-11-02",
       "updated": "2026-11-13"
+    },
+    {
+      "id": "backlog",
+      "name": "Backlog",
+      "description": "Keep a list of tickets for each project and start an agent on any of them.",
+      "author": "kouji-dev",
+      "source": "github:kouji-dev/orrery-releases#backlog@0.1.0",
+      "repository": "https://github.com/kouji-dev/orrery-releases",
+      "version": "0.1.0",
+      "kinds": [
+        "ui"
+      ],
+      "capabilities": [
+        "read",
+        "write"
+      ],
+      "builtin": false,
+      "added": "2026-12-07",
+      "updated": "2026-12-07"
+    },
+    {
+      "id": "changes",
+      "name": "Changes",
+      "description": "Stage, commit, push and pull the agent's changes, with branches, stashes and a diff per hunk.",
+      "author": "kouji-dev",
+      "source": "github:kouji-dev/orrery-releases#changes@0.1.0",
+      "repository": "https://github.com/kouji-dev/orrery-releases",
+      "version": "0.1.0",
+      "kinds": [
+        "ui"
+      ],
+      "capabilities": [
+        "spawn",
+        "read",
+        "write"
+      ],
+      "builtin": false,
+      "added": "2026-12-07",
+      "updated": "2026-12-07"
+    },
+    {
+      "id": "files",
+      "name": "Files",
+      "description": "A tree of the session's folder with each file's git status, and any file in it edited in a tab.",
+      "author": "kouji-dev",
+      "source": "github:kouji-dev/orrery-releases#files@0.1.0",
+      "repository": "https://github.com/kouji-dev/orrery-releases",
+      "version": "0.1.0",
+      "kinds": [
+        "ui"
+      ],
+      "capabilities": [
+        "spawn",
+        "read",
+        "write",
+        "ui"
+      ],
+      "builtin": false,
+      "added": "2026-12-07",
+      "updated": "2026-12-07"
+    },
+    {
+      "id": "git-graph",
+      "name": "Git graph",
+      "description": "The branches and history of the agent's repository as a graph, with each commit's changes and diffs.",
+      "author": "kouji-dev",
+      "source": "github:kouji-dev/orrery-releases#git-graph@0.1.0",
+      "repository": "https://github.com/kouji-dev/orrery-releases",
+      "version": "0.1.0",
+      "kinds": [
+        "ui"
+      ],
+      "capabilities": [
+        "spawn"
+      ],
+      "builtin": false,
+      "added": "2026-12-07",
+      "updated": "2026-12-07"
+    },
+    {
+      "id": "pull-requests",
+      "name": "Pull requests",
+      "description": "The pull requests of the agent's repository in a tab: create one from its branch, see checks and reviews.",
+      "author": "kouji-dev",
+      "source": "github:kouji-dev/orrery-releases#pull-requests@0.1.0",
+      "repository": "https://github.com/kouji-dev/orrery-releases",
+      "version": "0.1.0",
+      "kinds": [
+        "ui"
+      ],
+      "capabilities": [
+        "spawn"
+      ],
+      "builtin": false,
+      "added": "2026-12-07",
+      "updated": "2026-12-07"
+    },
+    {
+      "id": "review",
+      "name": "Review",
+      "description": "Read the agent's changes a hunk at a time, comment on each, and send the comments to the agent.",
+      "author": "kouji-dev",
+      "source": "github:kouji-dev/orrery-releases#review@0.1.0",
+      "repository": "https://github.com/kouji-dev/orrery-releases",
+      "version": "0.1.0",
+      "kinds": [
+        "ui"
+      ],
+      "capabilities": [
+        "spawn"
+      ],
+      "builtin": false,
+      "added": "2026-12-07",
+      "updated": "2026-12-07"
+    },
+    {
+      "id": "search",
+      "name": "Search",
+      "description": "Find and replace a text in every file of the agent's folder, in a tab, with the line of each match.",
+      "author": "kouji-dev",
+      "source": "github:kouji-dev/orrery-releases#search@0.1.0",
+      "repository": "https://github.com/kouji-dev/orrery-releases",
+      "version": "0.1.0",
+      "kinds": [
+        "ui"
+      ],
+      "capabilities": [
+        "spawn",
+        "read",
+        "write"
+      ],
+      "builtin": false,
+      "added": "2026-12-07",
+      "updated": "2026-12-07"
+    },
+    {
+      "id": "worktrees",
+      "name": "Worktrees",
+      "description": "See the worktrees of the agent's repository, and make one for a new branch to start another agent in.",
+      "author": "kouji-dev",
+      "source": "github:kouji-dev/orrery-releases#worktrees@0.1.0",
+      "repository": "https://github.com/kouji-dev/orrery-releases",
+      "version": "0.1.0",
+      "kinds": [
+        "ui"
+      ],
+      "capabilities": [
+        "spawn"
+      ],
+      "builtin": false,
+      "added": "2026-12-07",
+      "updated": "2026-12-07"
     }
   ]
 }
