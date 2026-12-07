@@ -377,6 +377,9 @@
       "kinds": [
         "ui"
       ],
+      "groups": [
+        "workspace"
+      ],
       "capabilities": [
         "read",
         "write"
@@ -395,6 +398,9 @@
       "version": "0.1.0",
       "kinds": [
         "ui"
+      ],
+      "groups": [
+        "workspace"
       ],
       "capabilities": [
         "spawn",
@@ -415,6 +421,9 @@
       "version": "0.1.0",
       "kinds": [
         "ui"
+      ],
+      "groups": [
+        "workspace"
       ],
       "capabilities": [
         "spawn",
@@ -437,6 +446,9 @@
       "kinds": [
         "ui"
       ],
+      "groups": [
+        "workspace"
+      ],
       "capabilities": [
         "spawn"
       ],
@@ -454,6 +466,9 @@
       "version": "0.1.0",
       "kinds": [
         "ui"
+      ],
+      "groups": [
+        "workspace"
       ],
       "capabilities": [
         "spawn"
@@ -473,6 +488,9 @@
       "kinds": [
         "ui"
       ],
+      "groups": [
+        "workspace"
+      ],
       "capabilities": [
         "spawn"
       ],
@@ -490,6 +508,9 @@
       "version": "0.1.0",
       "kinds": [
         "ui"
+      ],
+      "groups": [
+        "workspace"
       ],
       "capabilities": [
         "spawn",
@@ -510,6 +531,9 @@
       "version": "0.1.0",
       "kinds": [
         "ui"
+      ],
+      "groups": [
+        "workspace"
       ],
       "capabilities": [
         "spawn"
