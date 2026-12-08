@@ -1,12 +1,12 @@
 {
-  "version": "0.30.3",
-  "notes": "- Ctrl+C copies the selected text in a terminal, and still interrupts the program when nothing is selected.\n- Ctrl+V pastes, so text pastes into Claude Code and Codex. A right click copies the selection, or pastes.\n- Text that Claude Code copies (its own copy command) lands on your clipboard.\n- Alt with a letter reaches the program (Alt+B and Alt+F move by a word in a shell).\n- Ctrl+_ and Ctrl+/ undo in Claude Code and shells; F1 to F12 (but F11) and Insert work in terminal programs.\n- Agents pick the light or dark theme to match the app, and know when their session has the keys.\n- Dropping a file on Claude Code works while it reads the mouse.",
-  "pub_date": "2026-12-08T09:51:46.978Z",
+  "version": "0.30.4",
+  "notes": "- What's new is back as a dialog: press the version beside the logo, or the update button, to read what changed in every release since yours, then install from there. Load older releases to read further back.\n- Settings › Updates shows your version and has Check now. When a new version is out, a card offers Install and restart and What's new; a check that failed says why.\n- A failed update check tries again after 5, then 15 minutes, instead of waiting 6 hours.\n- Extensions: the screen shows what each extension is and does, with details, and installing shows its progress step by step. Install several at once, and remove one from its own dialog.\n- Every field that holds a path has a button that opens the Windows folder or file picker (New session, Settings).\n- Settings has one page per subject, and two- and three-way choices are segmented controls.\n- The Go to button left the top bar; Go to still opens with its key or from Commands.",
+  "pub_date": "2026-12-08T14:07:36.396Z",
   "platforms": {
     "darwin-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUbE1PY1lBaHB5eFNUVnU4WjBoZ3FEeVdCeGFiemN3dHF4d3RzZE1YMEJRV01DdkRTSkxmc0tNbTJlQlY3eW5FWWZxeVlWOERFOVNxYTN0RWU1YThSWmVjRWRUKzNRNkF3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NzIzMzU1CWZpbGU6T3JyZXJ5LmFwcC50YXIuZ3oKRkh6dTlQVG9XOEtGejc4Q1gycFY5eDBoeGtZSndyakd4bWtoOVJEb3ovaGlPZDVwaDBXNjA2Q2VTaGdnVEc1MkprbHBXRmtMMlFSYVU1WG1SMU83Qnc9PQo=",
-      "url": "https://github.com/kouji-dev/orrery-releases/releases/download/v0.30.3/Orrery.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUbE1PY1lBaHB5eFRGckV0SWVPcnBJdzExa0FkZ29JOXRhM1ZDT3k5L0ZMaU10NHZNYnZCVjlzU3ltcHg5UndjRFUzZDM2bXFGd2V2bnozejExT1ozaHRCdWRwdjZDQnd3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NzM4NzQzCWZpbGU6T3JyZXJ5LmFwcC50YXIuZ3oKUjU5TVFXRWFETHJJck9hYUNES05GaDlsUmg5eFdtOUR2LzRnLzZjYmYrdWpKMnowSXVVMEZTVEh5alBlbUZvdm4wUWtKOWlCa0dGVGdlV0Ivb3Y3Q1E9PQo=",
+      "url": "https://github.com/kouji-dev/orrery-releases/releases/download/v0.30.4/Orrery.app.tar.gz"
     }
   },
-  "dmg": "https://github.com/kouji-dev/orrery-releases/releases/download/v0.30.3/Orrery_0.30.3_aarch64.dmg"
+  "dmg": "https://github.com/kouji-dev/orrery-releases/releases/download/v0.30.4/Orrery_0.30.4_aarch64.dmg"
 }
