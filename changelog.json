@@ -1,10 +1,181 @@
 [
   {
+    "tag": "v0.30.3",
+    "channel": "beta",
+    "date": "December 8, 2026",
+    "ref": "85626e0",
+    "summary": "Copy and paste in terminals, right click, Alt and F keys, and file drops while an agent reads the mouse",
+    "commits": [
+      {
+        "type": "fix",
+        "hash": "85626e0",
+        "scope": "desktop",
+        "msg": "Ctrl+C copies the selected text in a terminal, and still interrupts the program when nothing is selected."
+      },
+      {
+        "type": "fix",
+        "hash": "85626e0",
+        "scope": "desktop",
+        "msg": "Ctrl+V pastes, so text pastes into Claude Code and Codex. A right click copies the selection, or pastes."
+      },
+      {
+        "type": "fix",
+        "hash": "85626e0",
+        "scope": "desktop",
+        "msg": "Text that Claude Code copies (its own copy command) lands on your clipboard."
+      },
+      {
+        "type": "fix",
+        "hash": "85626e0",
+        "scope": "desktop",
+        "msg": "Alt with a letter reaches the program (Alt+B and Alt+F move by a word in a shell)."
+      },
+      {
+        "type": "fix",
+        "hash": "85626e0",
+        "scope": "desktop",
+        "msg": "Ctrl+_ and Ctrl+/ undo in Claude Code and shells; F1 to F12 (but F11) and Insert work in terminal programs."
+      },
+      {
+        "type": "fix",
+        "hash": "85626e0",
+        "scope": "desktop",
+        "msg": "Agents pick the light or dark theme to match the app, and know when their session has the keys."
+      },
+      {
+        "type": "fix",
+        "hash": "85626e0",
+        "scope": "desktop",
+        "msg": "Dropping a file on Claude Code works while it reads the mouse."
+      }
+    ]
+  },
+  {
+    "tag": "v0.30.2",
+    "channel": "beta",
+    "date": "December 8, 2026",
+    "ref": "59828b5",
+    "summary": "Sessions import as agents, typing and caret fixes, bundled extensions, and the taskbar icon",
+    "commits": [
+      {
+        "type": "fix",
+        "hash": "59828b5",
+        "scope": "desktop",
+        "msg": "Your Claude, Codex and other agent sessions come back as agents when you move from the old Orrery app, not as plain shells. The import offers itself at first start, and Settings › About runs it again."
+      },
+      {
+        "type": "fix",
+        "hash": "59828b5",
+        "scope": "desktop",
+        "msg": "Installing extensions works again: the agent launchers, Projects and Performance now come with the app."
+      },
+      {
+        "type": "fix",
+        "hash": "59828b5",
+        "scope": "desktop",
+        "msg": "The window's close button closes the window."
+      },
+      {
+        "type": "fix",
+        "hash": "59828b5",
+        "scope": "desktop",
+        "msg": "Typing in an agent no longer repeats characters or garbles text when you go back and edit."
+      },
+      {
+        "type": "fix",
+        "hash": "59828b5",
+        "scope": "desktop",
+        "msg": "Shift, Ctrl or Alt + Enter adds a new line in Claude and other agents. Ctrl + arrows, Home, End and Ctrl + Backspace work as in a terminal."
+      },
+      {
+        "type": "fix",
+        "hash": "59828b5",
+        "scope": "desktop",
+        "msg": "The terminal caret sits on its cell and blinks."
+      },
+      {
+        "type": "fix",
+        "hash": "59828b5",
+        "scope": "desktop",
+        "msg": "The Files view scrolls long folders."
+      },
+      {
+        "type": "fix",
+        "hash": "59828b5",
+        "scope": "desktop",
+        "msg": "The app's icon shows when you pin it to the taskbar."
+      },
+      {
+        "type": "fix",
+        "hash": "59828b5",
+        "scope": "desktop",
+        "msg": "The start screen says \"Running the daemon service…\" while it waits."
+      }
+    ]
+  },
+  {
+    "tag": "v0.30.1",
+    "channel": "beta",
+    "date": "December 7, 2026",
+    "ref": "7fa812a",
+    "summary": "The new Orrery desktop app replaces the old Orrery app: sessions in folders, tabs and panes, and views as extensions",
+    "commits": [
+      {
+        "type": "feat",
+        "hash": "7fa812a",
+        "scope": "desktop",
+        "msg": "Sessions: each is a terminal that runs your shell or an agent (Claude Code, Codex and others). Put them in folders, open them in tabs and side-by-side panes. They keep running when the window is closed."
+      },
+      {
+        "type": "feat",
+        "hash": "7fa812a",
+        "scope": "desktop",
+        "msg": "Needs you: the bell lists every agent waiting for you, and you can answer a permission request from there."
+      },
+      {
+        "type": "feat",
+        "hash": "7fa812a",
+        "scope": "desktop",
+        "msg": "Agent and IDE modes, Go to, Commands (Ctrl+Space), Settings, and a Machines list for sessions on other computers."
+      },
+      {
+        "type": "feat",
+        "hash": "7fa812a",
+        "scope": "desktop",
+        "msg": "Notification sound and volume, a light and a dark theme, and the fonts ship with the app."
+      },
+      {
+        "type": "feat",
+        "hash": "7fa812a",
+        "scope": "desktop",
+        "msg": "Send feedback from the bottom bar, by your mail app."
+      },
+      {
+        "type": "feat",
+        "hash": "7fa812a",
+        "scope": "desktop",
+        "msg": "Each view (Files, Changes, Git graph and others) is its own extension: add or update it from the Extensions panel."
+      },
+      {
+        "type": "feat",
+        "hash": "7fa812a",
+        "scope": "desktop",
+        "msg": "Staging a file in Changes is instant again."
+      },
+      {
+        "type": "feat",
+        "hash": "7fa812a",
+        "scope": "desktop",
+        "msg": "The site's Desktop page shows the new app."
+      }
+    ]
+  },
+  {
     "tag": "v0.29.1",
     "channel": "beta",
     "date": "November 14, 2026",
     "ref": "105e351",
-    "summary": "one updater for Windows and macOS: the app closes, the update window downloads, installs and reopens it (decision 0019)",
+    "summary": "One updater on Windows and macOS: the app closes, the update window downloads and installs the new version, then reopens the app.",
     "commits": [
       {
         "type": "test",
@@ -25,7 +196,7 @@
     "channel": "beta",
     "date": "November 13, 2026",
     "ref": "03f4c09",
-    "summary": "the 2026-11 audit, worked through: terminals, memory, git backends, pull requests, safety",
+    "summary": "Terminals, memory use, git, pull requests and safety: the fixes from the November review.",
     "commits": [
       {
         "type": "chore",
