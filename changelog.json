@@ -1,5 +1,56 @@
 [
   {
+    "tag": "v0.30.4",
+    "channel": "beta",
+    "date": "December 8, 2026",
+    "ref": "8b7b4e7",
+    "summary": "What's new and updates in a dialog, a richer Extensions screen with install progress, and folder pickers for paths",
+    "commits": [
+      {
+        "type": "feat",
+        "hash": "8b7b4e7",
+        "scope": "desktop",
+        "msg": "What's new is back as a dialog: press the version beside the logo, or the update button, to read what changed in every release since yours, then install from there. Load older releases to read further back."
+      },
+      {
+        "type": "feat",
+        "hash": "8b7b4e7",
+        "scope": "desktop",
+        "msg": "Settings › Updates shows your version and has Check now. When a new version is out, a card offers Install and restart and What's new; a check that failed says why."
+      },
+      {
+        "type": "fix",
+        "hash": "8b7b4e7",
+        "scope": "desktop",
+        "msg": "A failed update check tries again after 5, then 15 minutes, instead of waiting 6 hours."
+      },
+      {
+        "type": "feat",
+        "hash": "8b7b4e7",
+        "scope": "desktop",
+        "msg": "Extensions: the screen shows what each extension is and does, with details, and installing shows its progress step by step. Install several at once, and remove one from its own dialog."
+      },
+      {
+        "type": "feat",
+        "hash": "8b7b4e7",
+        "scope": "desktop",
+        "msg": "Every field that holds a path has a button that opens the Windows folder or file picker (New session, Settings)."
+      },
+      {
+        "type": "feat",
+        "hash": "8b7b4e7",
+        "scope": "desktop",
+        "msg": "Settings has one page per subject, and two- and three-way choices are segmented controls."
+      },
+      {
+        "type": "fix",
+        "hash": "8b7b4e7",
+        "scope": "desktop",
+        "msg": "The Go to button left the top bar; Go to still opens with its key or from Commands."
+      }
+    ]
+  },
+  {
     "tag": "v0.30.3",
     "channel": "beta",
     "date": "December 8, 2026",
