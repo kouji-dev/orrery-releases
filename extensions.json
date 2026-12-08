@@ -416,9 +416,9 @@
       "name": "Files",
       "description": "A tree of the session's folder with each file's git status, and any file in it edited in a tab.",
       "author": "kouji-dev",
-      "source": "github:kouji-dev/orrery-releases#files@0.1.0",
+      "source": "github:kouji-dev/orrery-releases#files@0.1.1",
       "repository": "https://github.com/kouji-dev/orrery-releases",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "kinds": [
         "ui"
       ],
@@ -433,7 +433,7 @@
       ],
       "builtin": false,
       "added": "2026-12-07",
-      "updated": "2026-12-07"
+      "updated": "2026-12-08"
     },
     {
       "id": "git-graph",
