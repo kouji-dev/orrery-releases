@@ -1,12 +1,12 @@
 {
-  "version": "0.30.4",
-  "notes": "- What's new is back as a dialog: press the version beside the logo, or the update button, to read what changed in every release since yours, then install from there. Load older releases to read further back.\n- Settings › Updates shows your version and has Check now. When a new version is out, a card offers Install and restart and What's new; a check that failed says why.\n- A failed update check tries again after 5, then 15 minutes, instead of waiting 6 hours.\n- Extensions: the screen shows what each extension is and does, with details, and installing shows its progress step by step. Install several at once, and remove one from its own dialog.\n- Every field that holds a path has a button that opens the Windows folder or file picker (New session, Settings).\n- Settings has one page per subject, and two- and three-way choices are segmented controls.\n- The Go to button left the top bar; Go to still opens with its key or from Commands.",
-  "pub_date": "2026-12-08T14:07:36.396Z",
+  "version": "0.30.5",
+  "notes": "- Coming from cmux: on a Mac, Orrery reads cmux's saved session and offers to bring it over. Each workspace becomes a folder and each terminal a session; an agent keeps its conversation, and a split of two or three panes opens as one tab.\n- Settings › Migrations is a new page: one row for the old Orrery app and one for cmux, each with Import… to bring over what is new at any time. It replaces the row that was in About.\n- The import dialog lists every folder and session with a tick, so you choose what comes, and says what stays behind: browser tabs, previews, split sizes, scrollback and running processes.\n- `orrery ade import --source cmux` does the same from a terminal; `--check` shows what would come without changing anything.\n- cmux is macOS only: on Windows and Linux its row says so. Imported sessions arrive stopped, and panes open at even sizes.",
+  "pub_date": "2026-12-08T18:22:40.790Z",
   "platforms": {
     "darwin-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUbE1PY1lBaHB5eFRGckV0SWVPcnBJdzExa0FkZ29JOXRhM1ZDT3k5L0ZMaU10NHZNYnZCVjlzU3ltcHg5UndjRFUzZDM2bXFGd2V2bnozejExT1ozaHRCdWRwdjZDQnd3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NzM4NzQzCWZpbGU6T3JyZXJ5LmFwcC50YXIuZ3oKUjU5TVFXRWFETHJJck9hYUNES05GaDlsUmg5eFdtOUR2LzRnLzZjYmYrdWpKMnowSXVVMEZTVEh5alBlbUZvdm4wUWtKOWlCa0dGVGdlV0Ivb3Y3Q1E9PQo=",
-      "url": "https://github.com/kouji-dev/orrery-releases/releases/download/v0.30.4/Orrery.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUbE1PY1lBaHB5eGYrUUlidlBnYUZBWTMxVWpFVnFuNGcvMzZOajVuQ1k3VFBocXRWamVxT2x0aGN4NU1UQnJNeEEySlJGMk1QaWdpMXJlenlyTC9tcmtMSytReVhaZmdJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NzU0MTE5CWZpbGU6T3JyZXJ5LmFwcC50YXIuZ3oKZGtHM3pxRnJaVWMzakZBOVlUd0lGcjM1Z2pkNk85Zjh2QUtZMjRWUEpwQ3djOXJudTJaSE8ycUVjUXZPK0Y4ZXNpVytTaUY1b3IyNU5ka0dNei9FQkE9PQo=",
+      "url": "https://github.com/kouji-dev/orrery-releases/releases/download/v0.30.5/Orrery.app.tar.gz"
     }
   },
-  "dmg": "https://github.com/kouji-dev/orrery-releases/releases/download/v0.30.4/Orrery_0.30.4_aarch64.dmg"
+  "dmg": "https://github.com/kouji-dev/orrery-releases/releases/download/v0.30.5/Orrery_0.30.5_aarch64.dmg"
 }
