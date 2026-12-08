@@ -1,12 +1,12 @@
 {
-  "version": "0.30.1",
-  "notes": "Orrery v0.30.1",
-  "pub_date": "2026-12-07T20:48:27.720Z",
+  "version": "0.30.2",
+  "notes": "- Your Claude, Codex and other agent sessions come back as agents when you move from the old Orrery app, not as plain shells. The import offers itself at first start, and Settings › About runs it again.\n- Installing extensions works again: the agent launchers, Projects and Performance now come with the app.\n- The window's close button closes the window.\n- Typing in an agent no longer repeats characters or garbles text when you go back and edit.\n- Shift, Ctrl or Alt + Enter adds a new line in Claude and other agents. Ctrl + arrows, Home, End and Ctrl + Backspace work as in a terminal.\n- The terminal caret sits on its cell and blinks.\n- The Files view scrolls long folders.\n- The app's icon shows when you pin it to the taskbar.\n- The start screen says \"Running the daemon service…\" while it waits.",
+  "pub_date": "2026-12-08T08:48:46.164Z",
   "platforms": {
     "darwin-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUbE1PY1lBaHB5eFQwajQyZVhWZUtkM1dFRVdSMzJLdEVySDZBRncvUk9FYmJ0ZytvOEdLQVZkUlpMcEhxaG9wZUFTeWRJeDJlZlY2NGdhYndLWW9MUVh1djhSbmlMMlFZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2Njc2NDAyCWZpbGU6T3JyZXJ5LmFwcC50YXIuZ3oKcG1pZ1RmV20rSElBbE9Yb0d3U25HZEU3MjNLWUZrcUVLRGh2VGF3Nkt1YWhaczVNZmxPbDArc0loOXpOSStuZWFrendJaGVxRGc5b0ljZWluL01uQnc9PQo=",
-      "url": "https://github.com/kouji-dev/orrery-releases/releases/download/v0.30.1/Orrery.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUbE1PY1lBaHB5eFNoRFg1M0dqNFZCeC9CUDZmMFdpZzVJRTFDMFdyL29heUVGRG5hblNHRG8zSlNORDFrTjFZcHc4SnJYV3VQY1d3Z21jTDlaNHlUcHg0bHZmb3Npc0FVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NzE5NjQ0CWZpbGU6T3JyZXJ5LmFwcC50YXIuZ3oKZzRacXBCalRRMWVMVWV0ZnhRa0tBcXkzYURDZlNLNTN1dzJ2ZVpBenRNMkdjWDM4UEZKcTFPV01oL0ZUczFzNnc2THpGSGkwU0FySEFVd3RRNmJpQVE9PQo=",
+      "url": "https://github.com/kouji-dev/orrery-releases/releases/download/v0.30.2/Orrery.app.tar.gz"
     }
   },
-  "dmg": "https://github.com/kouji-dev/orrery-releases/releases/download/v0.30.1/Orrery_0.30.1_aarch64.dmg"
+  "dmg": "https://github.com/kouji-dev/orrery-releases/releases/download/v0.30.2/Orrery_0.30.2_aarch64.dmg"
 }
