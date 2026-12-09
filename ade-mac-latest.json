@@ -1,11 +1,11 @@
 {
-  "version": "0.30.9",
-  "notes": "- On a Mac, `claude` and the other tools your terminal finds are found by Orrery too: the app takes its `PATH` from your login shell as it starts, for New session, the background service and every session.\n- Shell sessions on a Mac start as login shells, as Terminal does, so Homebrew and nvm lines in your profile work.\n- After updating, stop the background service once so it picks the new `PATH` up: `/Applications/Orrery.app/Contents/MacOS/orrery node down`, then open Orrery.\n- This version is for the Mac only; Windows gets these changes with the next one.",
-  "pub_date": "2026-12-09T12:32:23.884Z",
+  "version": "0.30.10",
+  "notes": "- After an update, the background service an earlier version started is replaced at the next start when no session runs in it, so fixes reach your sessions without a command.\n- On a Mac the folder and file buttons of a path field open the system's dialog.\n- Every failure or warning the footer shows is also written to the log file.\n- This version is for the Mac only; Windows gets these changes with the next one.",
+  "pub_date": "2026-12-09T13:22:11.474Z",
   "platforms": {
     "darwin-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUbE1PY1lBaHB5eFFXcHNPWHB2VnJtblRTbzZFQWZCY0FiNzBSSklTSnlaOXF6cUlUUFFSODRwSG95VWdpZFRVcmhTUTdMd1VjbUpqNlBLdGxPUEluenQxWmVxaGJsSkE0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2ODE5NDQxCWZpbGU6T3JyZXJ5LmFwcC50YXIuZ3oKckRNYXRFMXYrb2ZMWkVXYVRVdGswS1BlU1ZCNjZ4czZNVmtRajc2cjlJV3paVU5VVnBlZnJLcDdRamJLcENVdXNYS1lQc2VoQUpuQ0NTTzQxZ01HRGc9PQo=",
-      "url": "https://github.com/kouji-dev/orrery-releases/releases/download/v0.30.9/Orrery.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUbE1PY1lBaHB5eFpzZS9CUnRmdUl3MGdWOFNINzIwM0YrMlNscTUwN3I4bkI3YXh2bmw1YlJIR0o4WDcyWFY1VkZoOHR4aXcvd05MenpWbWY0alRWNmU2aGhJRTF3ZUFZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2ODIyNDY5CWZpbGU6T3JyZXJ5LmFwcC50YXIuZ3oKci8zVENJRlVjRjgvTnVUcVBLN2FjQklzUWZUS2ZxU1lVdlFrSFQ5VmEremErVTR1NXgrdHNSeEkvT0IxVEFyWU9jMXFpZWtjMStGV3c0RUVQNXJDRGc9PQo=",
+      "url": "https://github.com/kouji-dev/orrery-releases/releases/download/v0.30.10/Orrery.app.tar.gz"
     }
   }
 }
