@@ -1,5 +1,38 @@
 [
   {
+    "tag": "v0.30.9",
+    "channel": "beta",
+    "date": "December 9, 2026",
+    "ref": "2203030",
+    "summary": "Mac only: claude and your other tools are found, the app takes its PATH from your login shell",
+    "commits": [
+      {
+        "type": "fix",
+        "hash": "2203030",
+        "scope": "desktop",
+        "msg": "On a Mac, claude and the other tools your terminal finds are found by Orrery too: the app takes its PATH from your login shell as it starts, for New session, the background service and every session."
+      },
+      {
+        "type": "fix",
+        "hash": "2203030",
+        "scope": "desktop",
+        "msg": "Shell sessions on a Mac start as login shells, as Terminal does, so Homebrew and nvm lines in your profile work."
+      },
+      {
+        "type": "fix",
+        "hash": "2203030",
+        "scope": "desktop",
+        "msg": "After updating, stop the background service once so it picks the new PATH up: /Applications/Orrery.app/Contents/MacOS/orrery node down, then open Orrery."
+      },
+      {
+        "type": "fix",
+        "hash": "2203030",
+        "scope": "desktop",
+        "msg": "This version is for the Mac only; Windows gets these changes with the next one."
+      }
+    ]
+  },
+  {
     "tag": "v0.30.8",
     "channel": "beta",
     "date": "December 9, 2026",
