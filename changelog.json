@@ -1,5 +1,50 @@
 [
   {
+    "tag": "v0.30.7",
+    "channel": "beta",
+    "date": "December 9, 2026",
+    "ref": "34612b8",
+    "summary": "Mac only: Orrery starts when opened from the Finder, Quit works on the start screen, and the log says which orrery runs",
+    "commits": [
+      {
+        "type": "fix",
+        "hash": "34612b8",
+        "scope": "desktop",
+        "msg": "On a Mac, Orrery starts when opened from the Finder: its background service now starts in the Orrery home, not in a folder it cannot write to."
+      },
+      {
+        "type": "fix",
+        "hash": "34612b8",
+        "scope": "desktop",
+        "msg": "Quit works on the start screen on a Mac."
+      },
+      {
+        "type": "fix",
+        "hash": "34612b8",
+        "scope": "desktop",
+        "msg": "When the background service refuses to start, the screen shows its own reason."
+      },
+      {
+        "type": "fix",
+        "hash": "34612b8",
+        "scope": "desktop",
+        "msg": "The start checks Orrery's own orrery first: when it is missing or too old, the screen says so and Download opens getorrery.dev."
+      },
+      {
+        "type": "fix",
+        "hash": "34612b8",
+        "scope": "desktop",
+        "msg": "The log says more at every start: which orrery the app runs, its version, another one on your PATH, the service found or started, and all a failed start said."
+      },
+      {
+        "type": "fix",
+        "hash": "34612b8",
+        "scope": "desktop",
+        "msg": "This version is for the Mac only; Windows gets these changes with the next one."
+      }
+    ]
+  },
+  {
     "tag": "v0.30.6",
     "channel": "beta",
     "date": "December 9, 2026",
