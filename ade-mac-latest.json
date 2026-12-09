@@ -1,12 +1,12 @@
 {
-  "version": "0.30.5",
-  "notes": "- Coming from cmux: on a Mac, Orrery reads cmux's saved session and offers to bring it over. Each workspace becomes a folder and each terminal a session; an agent keeps its conversation, and a split of two or three panes opens as one tab.\n- Settings › Migrations is a new page: one row for the old Orrery app and one for cmux, each with Import… to bring over what is new at any time. It replaces the row that was in About.\n- The import dialog lists every folder and session with a tick, so you choose what comes, and says what stays behind: browser tabs, previews, split sizes, scrollback and running processes.\n- `orrery ade import --source cmux` does the same from a terminal; `--check` shows what would come without changing anything.\n- cmux is macOS only: on Windows and Linux its row says so. Imported sessions arrive stopped, and panes open at even sizes.",
-  "pub_date": "2026-12-08T18:22:40.790Z",
+  "version": "0.30.6",
+  "notes": "- Claude Code and the other agents are found again when an older Claude Code extension is installed: New session lists them, and imported agent sessions start.\n- A background service left running by an older Orrery no longer breaks the start. With nothing running in it the app replaces it; otherwise it asks first, with Restart.\n- When Orrery cannot start its background service, the start screen says why in the service's own words.\n- On a Mac the caret stays on the text as you type in a terminal.\n- Importing from cmux a second time no longer adds the same sessions again.\n- No console window flashes while Orrery looks for your agents' programs on Windows.",
+  "pub_date": "2026-12-09T09:12:13.009Z",
   "platforms": {
     "darwin-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUbE1PY1lBaHB5eGYrUUlidlBnYUZBWTMxVWpFVnFuNGcvMzZOajVuQ1k3VFBocXRWamVxT2x0aGN4NU1UQnJNeEEySlJGMk1QaWdpMXJlenlyTC9tcmtMSytReVhaZmdJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NzU0MTE5CWZpbGU6T3JyZXJ5LmFwcC50YXIuZ3oKZGtHM3pxRnJaVWMzakZBOVlUd0lGcjM1Z2pkNk85Zjh2QUtZMjRWUEpwQ3djOXJudTJaSE8ycUVjUXZPK0Y4ZXNpVytTaUY1b3IyNU5ka0dNei9FQkE9PQo=",
-      "url": "https://github.com/kouji-dev/orrery-releases/releases/download/v0.30.5/Orrery.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUbE1PY1lBaHB5eFdNa1IxMEdNRFZ0ZHNqK0JBZ2lvTWVBbHN4K0R1YmRkcDE5dURCaVpoREVqSWpnaGx5clVEaUhLeW4yWTdpYUhmWWtZdHd3Mit5VzRkSHVFWmhWM3c0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2ODA3NDQzCWZpbGU6T3JyZXJ5LmFwcC50YXIuZ3oKQlpzWWZENWR0ZVFxN1J4b0ljMVhRYVRzQ0hROEdMcFF0Z05ieFhtVW9TSWJPSm5VR3UyRWFvY21pazNoNHhVUlZ0eEJ5WWtVSDRwUVMydFQ1ZXlIQ0E9PQo=",
+      "url": "https://github.com/kouji-dev/orrery-releases/releases/download/v0.30.6/Orrery.app.tar.gz"
     }
   },
-  "dmg": "https://github.com/kouji-dev/orrery-releases/releases/download/v0.30.5/Orrery_0.30.5_aarch64.dmg"
+  "dmg": "https://github.com/kouji-dev/orrery-releases/releases/download/v0.30.6/Orrery_0.30.6_aarch64.dmg"
 }
