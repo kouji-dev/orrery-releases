@@ -1,11 +1,11 @@
 {
-  "version": "0.30.10",
-  "notes": "- After an update, the background service an earlier version started is replaced at the next start when no session runs in it, so fixes reach your sessions without a command.\n- On a Mac the folder and file buttons of a path field open the system's dialog.\n- Every failure or warning the footer shows is also written to the log file.\n- This version is for the Mac only; Windows gets these changes with the next one.",
-  "pub_date": "2026-12-09T13:22:11.474Z",
+  "version": "0.30.11",
+  "notes": "- On a Mac, Files, Changes and the other extension views are shown inside the window, as on Windows.\n- While a popup or a menu is drawn over a view on a Mac, that view is hidden until it closes.\n- This version is for the Mac only; Windows gets these changes with the next one.",
+  "pub_date": "2026-12-09T13:44:29.379Z",
   "platforms": {
     "darwin-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUbE1PY1lBaHB5eFpzZS9CUnRmdUl3MGdWOFNINzIwM0YrMlNscTUwN3I4bkI3YXh2bmw1YlJIR0o4WDcyWFY1VkZoOHR4aXcvd05MenpWbWY0alRWNmU2aGhJRTF3ZUFZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2ODIyNDY5CWZpbGU6T3JyZXJ5LmFwcC50YXIuZ3oKci8zVENJRlVjRjgvTnVUcVBLN2FjQklzUWZUS2ZxU1lVdlFrSFQ5VmEremErVTR1NXgrdHNSeEkvT0IxVEFyWU9jMXFpZWtjMStGV3c0RUVQNXJDRGc9PQo=",
-      "url": "https://github.com/kouji-dev/orrery-releases/releases/download/v0.30.10/Orrery.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUbE1PY1lBaHB5eFVxQ2ZEY3oxK3Q1eUp4RU5JYWNaVHZReW5MSzRSZThXZ1RuTFo3S1YxTHgvOERJWjVXM0cxSG1xamlmT0xFdTU2eGY3eVMzMnNHak5mTWZCUlNmZGdJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2ODIzNzcxCWZpbGU6T3JyZXJ5LmFwcC50YXIuZ3oKWmFLZHQ1aUVETmU2OWJxei9jUzljV29pNk1UaEdBbGFaS2FESWt3Qm54WVQ5RVRBQU9acDhIYUNzcTFIVkMwMDZYK1Q5c3hZajkwb2F1RXdGQjQxREE9PQo=",
+      "url": "https://github.com/kouji-dev/orrery-releases/releases/download/v0.30.11/Orrery.app.tar.gz"
     }
   }
 }
