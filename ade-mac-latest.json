@@ -1,11 +1,11 @@
 {
-  "version": "0.30.7",
-  "notes": "- On a Mac, Orrery starts when opened from the Finder: its background service now starts in the Orrery home, not in a folder it cannot write to.\n- Quit works on the start screen on a Mac.\n- When the background service refuses to start, the screen shows its own reason.\n- The start checks Orrery's own `orrery` first: when it is missing or too old, the screen says so and **Download** opens getorrery.dev.\n- The log says more at every start: which `orrery` the app runs, its version, another one on your `PATH`, the service found or started, and all a failed start said.\n- This version is for the Mac only; Windows gets these changes with the next one.",
-  "pub_date": "2026-12-09T10:25:31.819Z",
+  "version": "0.30.8",
+  "notes": "- On a Mac, Orrery no longer stays on \"Waiting for the views to load\": the start finishes and your sessions open.\n- Quit, the views list and the rest of the window's housekeeping now run the same way on Windows, Mac and Linux.\n- On a Mac and Linux the window shows sessions and terminals; extension views such as Files and Changes are not shown there yet, and the log says so.\n- This version is for the Mac only; Windows gets these changes with the next one.",
+  "pub_date": "2026-12-09T11:59:35.309Z",
   "platforms": {
     "darwin-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUbE1PY1lBaHB5eFVOUi9uTmFTWW9nOHg5enNBSE43M0tlaHRjWW5QTUluSzFlenFiQldDWVo4V1dUWWI1elpOSE5LL0lOOXZEdExjaFV5MER0T0tMd2MzME1YWXZOUWdRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2ODExODQ5CWZpbGU6T3JyZXJ5LmFwcC50YXIuZ3oKSEhGbUN5bHpDMG5ReStDN0dMNlo0dDJlZHlBV1NkRXlSVlU4K2lHNWt4N1hEWlRVMkRpQnIwTnJRUk0ySXlCUEZveldEdXVFMjBUemRwbjVCTjNKQ1E9PQo=",
-      "url": "https://github.com/kouji-dev/orrery-releases/releases/download/v0.30.7/Orrery.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUbE1PY1lBaHB5eFIyNU4zUkJIbXBmd1hNQ0VFOHA5MXhlaVJHVGxMN2kybmliaFQ3Z3k5RTRvcnhxY3dvTTdsZE5iMkRtU2RLaVdneUNtTzBKaUtyUURuWGJZQ2g1MVFJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2ODE3NTAxCWZpbGU6T3JyZXJ5LmFwcC50YXIuZ3oKL2xieTdJNHBiUnVTbXJnY01IWWxud0p6VVNxNWxTMXBDV25NNTVIWUczSjV6Rm1GT0FhTkNOZHdHazh2MGFtQ1hCNnhVRWNyd1FYTWdOTFRWelVCRGc9PQo=",
+      "url": "https://github.com/kouji-dev/orrery-releases/releases/download/v0.30.8/Orrery.app.tar.gz"
     }
   }
 }
