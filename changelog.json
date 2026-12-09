@@ -1,5 +1,50 @@
 [
   {
+    "tag": "v0.30.6",
+    "channel": "beta",
+    "date": "December 9, 2026",
+    "ref": "67075ab",
+    "summary": "Agents are found again beside an older extension, an older background service is replaced at start, and the Mac caret stays on the text",
+    "commits": [
+      {
+        "type": "fix",
+        "hash": "67075ab",
+        "scope": "desktop",
+        "msg": "Claude Code and the other agents are found again when an older Claude Code extension is installed: New session lists them, and imported agent sessions start."
+      },
+      {
+        "type": "fix",
+        "hash": "67075ab",
+        "scope": "desktop",
+        "msg": "A background service left running by an older Orrery no longer breaks the start. With nothing running in it the app replaces it; otherwise it asks first, with Restart."
+      },
+      {
+        "type": "fix",
+        "hash": "67075ab",
+        "scope": "desktop",
+        "msg": "When Orrery cannot start its background service, the start screen says why in the service's own words."
+      },
+      {
+        "type": "fix",
+        "hash": "67075ab",
+        "scope": "desktop",
+        "msg": "On a Mac the caret stays on the text as you type in a terminal."
+      },
+      {
+        "type": "fix",
+        "hash": "67075ab",
+        "scope": "desktop",
+        "msg": "Importing from cmux a second time no longer adds the same sessions again."
+      },
+      {
+        "type": "fix",
+        "hash": "67075ab",
+        "scope": "desktop",
+        "msg": "No console window flashes while Orrery looks for your agents' programs on Windows."
+      }
+    ]
+  },
+  {
     "tag": "v0.30.5",
     "channel": "beta",
     "date": "December 8, 2026",
