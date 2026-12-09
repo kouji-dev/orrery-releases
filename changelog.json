@@ -1,5 +1,38 @@
 [
   {
+    "tag": "v0.30.8",
+    "channel": "beta",
+    "date": "December 9, 2026",
+    "ref": "9adaca2",
+    "summary": "Mac only: the start no longer stays on Waiting for the views to load",
+    "commits": [
+      {
+        "type": "fix",
+        "hash": "9adaca2",
+        "scope": "desktop",
+        "msg": "On a Mac, Orrery no longer stays on \"Waiting for the views to load\": the start finishes and your sessions open."
+      },
+      {
+        "type": "fix",
+        "hash": "9adaca2",
+        "scope": "desktop",
+        "msg": "Quit, the views list and the rest of the window's housekeeping now run the same way on Windows, Mac and Linux."
+      },
+      {
+        "type": "fix",
+        "hash": "9adaca2",
+        "scope": "desktop",
+        "msg": "On a Mac and Linux the window shows sessions and terminals; extension views such as Files and Changes are not shown there yet, and the log says so."
+      },
+      {
+        "type": "fix",
+        "hash": "9adaca2",
+        "scope": "desktop",
+        "msg": "This version is for the Mac only; Windows gets these changes with the next one."
+      }
+    ]
+  },
+  {
     "tag": "v0.30.7",
     "channel": "beta",
     "date": "December 9, 2026",
