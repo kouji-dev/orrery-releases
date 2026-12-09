@@ -1,12 +1,11 @@
 {
-  "version": "0.30.6",
-  "notes": "- Claude Code and the other agents are found again when an older Claude Code extension is installed: New session lists them, and imported agent sessions start.\n- A background service left running by an older Orrery no longer breaks the start. With nothing running in it the app replaces it; otherwise it asks first, with Restart.\n- When Orrery cannot start its background service, the start screen says why in the service's own words.\n- On a Mac the caret stays on the text as you type in a terminal.\n- Importing from cmux a second time no longer adds the same sessions again.\n- No console window flashes while Orrery looks for your agents' programs on Windows.",
-  "pub_date": "2026-12-09T09:12:13.009Z",
+  "version": "0.30.7",
+  "notes": "- On a Mac, Orrery starts when opened from the Finder: its background service now starts in the Orrery home, not in a folder it cannot write to.\n- Quit works on the start screen on a Mac.\n- When the background service refuses to start, the screen shows its own reason.\n- The start checks Orrery's own `orrery` first: when it is missing or too old, the screen says so and **Download** opens getorrery.dev.\n- The log says more at every start: which `orrery` the app runs, its version, another one on your `PATH`, the service found or started, and all a failed start said.\n- This version is for the Mac only; Windows gets these changes with the next one.",
+  "pub_date": "2026-12-09T10:25:31.819Z",
   "platforms": {
     "darwin-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUbE1PY1lBaHB5eFdNa1IxMEdNRFZ0ZHNqK0JBZ2lvTWVBbHN4K0R1YmRkcDE5dURCaVpoREVqSWpnaGx5clVEaUhLeW4yWTdpYUhmWWtZdHd3Mit5VzRkSHVFWmhWM3c0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2ODA3NDQzCWZpbGU6T3JyZXJ5LmFwcC50YXIuZ3oKQlpzWWZENWR0ZVFxN1J4b0ljMVhRYVRzQ0hROEdMcFF0Z05ieFhtVW9TSWJPSm5VR3UyRWFvY21pazNoNHhVUlZ0eEJ5WWtVSDRwUVMydFQ1ZXlIQ0E9PQo=",
-      "url": "https://github.com/kouji-dev/orrery-releases/releases/download/v0.30.6/Orrery.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUbE1PY1lBaHB5eFVOUi9uTmFTWW9nOHg5enNBSE43M0tlaHRjWW5QTUluSzFlenFiQldDWVo4V1dUWWI1elpOSE5LL0lOOXZEdExjaFV5MER0T0tMd2MzME1YWXZOUWdRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2ODExODQ5CWZpbGU6T3JyZXJ5LmFwcC50YXIuZ3oKSEhGbUN5bHpDMG5ReStDN0dMNlo0dDJlZHlBV1NkRXlSVlU4K2lHNWt4N1hEWlRVMkRpQnIwTnJRUk0ySXlCUEZveldEdXVFMjBUemRwbjVCTjNKQ1E9PQo=",
+      "url": "https://github.com/kouji-dev/orrery-releases/releases/download/v0.30.7/Orrery.app.tar.gz"
     }
-  },
-  "dmg": "https://github.com/kouji-dev/orrery-releases/releases/download/v0.30.6/Orrery_0.30.6_aarch64.dmg"
+  }
 }
