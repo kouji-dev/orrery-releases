@@ -1,5 +1,38 @@
 [
   {
+    "tag": "v0.30.10",
+    "channel": "beta",
+    "date": "December 9, 2026",
+    "ref": "b8be6f6",
+    "summary": "Mac only: a service from before an update is replaced, the path picker opens, footer failures are in the log",
+    "commits": [
+      {
+        "type": "fix",
+        "hash": "b8be6f6",
+        "scope": "desktop",
+        "msg": "After an update, the background service an earlier version started is replaced at the next start when no session runs in it, so fixes reach your sessions without a command."
+      },
+      {
+        "type": "fix",
+        "hash": "b8be6f6",
+        "scope": "desktop",
+        "msg": "On a Mac the folder and file buttons of a path field open the system's dialog."
+      },
+      {
+        "type": "fix",
+        "hash": "b8be6f6",
+        "scope": "desktop",
+        "msg": "Every failure or warning the footer shows is also written to the log file."
+      },
+      {
+        "type": "fix",
+        "hash": "b8be6f6",
+        "scope": "desktop",
+        "msg": "This version is for the Mac only; Windows gets these changes with the next one."
+      }
+    ]
+  },
+  {
     "tag": "v0.30.9",
     "channel": "beta",
     "date": "December 9, 2026",
