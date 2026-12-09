@@ -1,5 +1,32 @@
 [
   {
+    "tag": "v0.30.11",
+    "channel": "beta",
+    "date": "December 9, 2026",
+    "ref": "144afff",
+    "summary": "Mac only: Files, Changes and the other extension views are shown inside the window",
+    "commits": [
+      {
+        "type": "fix",
+        "hash": "144afff",
+        "scope": "desktop",
+        "msg": "On a Mac, Files, Changes and the other extension views are shown inside the window, as on Windows."
+      },
+      {
+        "type": "fix",
+        "hash": "144afff",
+        "scope": "desktop",
+        "msg": "While a popup or a menu is drawn over a view on a Mac, that view is hidden until it closes."
+      },
+      {
+        "type": "fix",
+        "hash": "144afff",
+        "scope": "desktop",
+        "msg": "This version is for the Mac only; Windows gets these changes with the next one."
+      }
+    ]
+  },
+  {
     "tag": "v0.30.10",
     "channel": "beta",
     "date": "December 9, 2026",
