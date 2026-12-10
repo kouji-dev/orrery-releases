@@ -1,11 +1,11 @@
 {
-  "version": "0.30.11",
-  "notes": "- On a Mac, Files, Changes and the other extension views are shown inside the window, as on Windows.\n- While a popup or a menu is drawn over a view on a Mac, that view is hidden until it closes.\n- This version is for the Mac only; Windows gets these changes with the next one.",
-  "pub_date": "2026-12-09T13:44:29.379Z",
+  "version": "0.30.12",
+  "notes": "- A web page beside a session: the globe on a session's header opens a browser pane right of it, with Back, Forward, Reload, an address, History and Open in your browser. It moves, groups and is saved like any pane.\n- In a web pane, `Ctrl+L` selects the address, `Ctrl+R` reloads, `Ctrl+H` opens History, and `Alt+Left` and `Alt+Right` go back and forward.\n- Files, Changes and the other views work on a stopped session too: they follow the session's folder whether its agent runs or not.\n- This version is for the Mac only; Windows gets these changes with the next one.",
+  "pub_date": "2026-12-10T09:01:28.852Z",
   "platforms": {
     "darwin-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUbE1PY1lBaHB5eFVxQ2ZEY3oxK3Q1eUp4RU5JYWNaVHZReW5MSzRSZThXZ1RuTFo3S1YxTHgvOERJWjVXM0cxSG1xamlmT0xFdTU2eGY3eVMzMnNHak5mTWZCUlNmZGdJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2ODIzNzcxCWZpbGU6T3JyZXJ5LmFwcC50YXIuZ3oKWmFLZHQ1aUVETmU2OWJxei9jUzljV29pNk1UaEdBbGFaS2FESWt3Qm54WVQ5RVRBQU9acDhIYUNzcTFIVkMwMDZYK1Q5c3hZajkwb2F1RXdGQjQxREE9PQo=",
-      "url": "https://github.com/kouji-dev/orrery-releases/releases/download/v0.30.11/Orrery.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUbE1PY1lBaHB5eFprdGpQeStCRFk2UmMwdjdieE54TGdCcXRQNjFpVXpJS2FBVFFmV2VpTXRrSXY4UitRb1ZDQjlvQitCUEt6NlFvZk1qMVBTRUJqZnYwanVEbzIvbUFrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2ODkzMjE1CWZpbGU6T3JyZXJ5LmFwcC50YXIuZ3oKbWI0QWhldmw2eVVVT1dZQkwxMlZWYTNPb1NJOTZwTjVzSFZaSXI0aEEyaGNNOFdYZ3pkdTE1R0NGZncwQjF2UVRhYjkvWHFvMDBTMmF0S3ZBSUs0REE9PQo=",
+      "url": "https://github.com/kouji-dev/orrery-releases/releases/download/v0.30.12/Orrery.app.tar.gz"
     }
   }
 }
