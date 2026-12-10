@@ -1,5 +1,38 @@
 [
   {
+    "tag": "v0.30.12",
+    "channel": "beta",
+    "date": "December 10, 2026",
+    "ref": "9b50c07",
+    "summary": "Mac only: a web page beside a session, and views on stopped sessions",
+    "commits": [
+      {
+        "type": "feat",
+        "hash": "9b50c07",
+        "scope": "desktop",
+        "msg": "A web page beside a session: the globe on a session's header opens a browser pane right of it, with Back, Forward, Reload, an address, History and Open in your browser. It moves, groups and is saved like any pane."
+      },
+      {
+        "type": "feat",
+        "hash": "9b50c07",
+        "scope": "desktop",
+        "msg": "In a web pane, `Ctrl+L` selects the address, `Ctrl+R` reloads, `Ctrl+H` opens History, and `Alt+Left` and `Alt+Right` go back and forward."
+      },
+      {
+        "type": "feat",
+        "hash": "9b50c07",
+        "scope": "desktop",
+        "msg": "Files, Changes and the other views work on a stopped session too: they follow the session's folder whether its agent runs or not."
+      },
+      {
+        "type": "fix",
+        "hash": "9b50c07",
+        "scope": "desktop",
+        "msg": "This version is for the Mac only; Windows gets these changes with the next one."
+      }
+    ]
+  },
+  {
     "tag": "v0.30.11",
     "channel": "beta",
     "date": "December 9, 2026",
