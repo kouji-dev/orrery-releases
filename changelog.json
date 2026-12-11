@@ -1,5 +1,56 @@
 [
   {
+    "tag": "v0.30.15",
+    "channel": "beta",
+    "date": "December 11, 2026",
+    "ref": "6dc059b",
+    "summary": "An update popup with download progress, and the shortcuts working from a terminal on a Mac",
+    "commits": [
+      {
+        "type": "feat",
+        "hash": "6dc059b",
+        "scope": "desktop",
+        "msg": "When an update is out, a popup at the bottom of the window offers What's new, Later and Update now, then shows the download in percent and Restarting; the top bar, What's new and Settings show the same progress"
+      },
+      {
+        "type": "fix",
+        "hash": "6dc059b",
+        "scope": "desktop",
+        "msg": "On a Mac, ctrl+space and the shortcuts work while you type in a terminal or a view"
+      },
+      {
+        "type": "fix",
+        "hash": "6dc059b",
+        "scope": "desktop",
+        "msg": "Esc closes Needs you, the Changes dialog, a pane's session list and Feedback even when a terminal has the keys, and cancels a tab drag"
+      },
+      {
+        "type": "fix",
+        "hash": "6dc059b",
+        "scope": "desktop",
+        "msg": "A web page no longer stays lit or takes the pointer under a dialog, a screen or a menu"
+      },
+      {
+        "type": "fix",
+        "hash": "6dc059b",
+        "scope": "desktop",
+        "msg": "Dialogs, the command palette, Go to, menus, tooltips and the find row share one look"
+      },
+      {
+        "type": "fix",
+        "hash": "6dc059b",
+        "scope": "desktop",
+        "msg": "The loading screen always shows for a moment at start"
+      },
+      {
+        "type": "fix",
+        "hash": "6dc059b",
+        "scope": "desktop",
+        "msg": "Selecting text with Shift held in a terminal is no longer cut short"
+      }
+    ]
+  },
+  {
     "tag": "v0.30.14",
     "channel": "beta",
     "date": "December 11, 2026",
