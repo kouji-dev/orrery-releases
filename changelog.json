@@ -1,5 +1,32 @@
 [
   {
+    "tag": "v0.30.14",
+    "channel": "beta",
+    "date": "December 11, 2026",
+    "ref": "983b77e",
+    "summary": "New session groups branches into Local and Origin, and shows each agent being checked",
+    "commits": [
+      {
+        "type": "feat",
+        "hash": "983b77e",
+        "scope": "desktop",
+        "msg": "New session lists a repository's branches in two groups, Local and Origin; an Origin branch you do not have yet is added as a new worktree under its own name"
+      },
+      {
+        "type": "feat",
+        "hash": "983b77e",
+        "scope": "desktop",
+        "msg": "While New session checks which agent CLIs are installed, each agent card shows a turning ring, then whether that agent is installed"
+      },
+      {
+        "type": "fix",
+        "hash": "983b77e",
+        "scope": "desktop",
+        "msg": "On a Mac, a terminal takes the keyboard back when you press or let go of Shift while the pointer is over it"
+      }
+    ]
+  },
+  {
     "tag": "v0.30.13",
     "channel": "beta",
     "date": "December 11, 2026",
