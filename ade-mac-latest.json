@@ -1,12 +1,12 @@
 {
-  "version": "0.30.14",
-  "notes": "- New session lists a repository's branches in two groups, Local and Origin. An Origin branch you do not have yet is added as a new worktree under its own name.\n- While New session checks which agent CLIs are installed, each agent card shows a turning ring; then it shows whether that agent is installed.\n- On a Mac, a terminal takes the keyboard back when you press or let go of Shift while the pointer is over it.",
-  "pub_date": "2026-12-11T16:28:27.106Z",
+  "version": "0.30.15",
+  "notes": "- When an update is out, a popup at the bottom of the window offers What's new, Later and Update now, then shows the download in percent and Restarting. The top bar, What's new and Settings show the same progress.\n- On a Mac, ctrl+space and the shortcuts work while you type in a terminal or a view.\n- Esc closes Needs you, the Changes dialog, a pane's session list and Feedback even when a terminal has the keys, and cancels a tab drag.\n- A web page no longer stays lit or takes the pointer under a dialog, a screen or a menu.\n- Dialogs, the command palette, Go to, menus, tooltips and the find row share one look.\n- The loading screen always shows for a moment at start.\n- Selecting text with Shift held in a terminal is no longer cut short.",
+  "pub_date": "2026-12-11T19:22:23.035Z",
   "platforms": {
     "darwin-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUbE1PY1lBaHB5eGNkQVpGaVU2OThwOXZZdWdaK2hKU08wYWljV0hUc0pQZUhpR1FObnVuU3Q5QWw4Z0FlbkVqbC9lQ3I1dTBNQmFRaGtxcmZtUldodFRUcUFBSlVjb1FBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MDA2NDI1CWZpbGU6T3JyZXJ5LmFwcC50YXIuZ3oKOUpQNzFlZjNOa25IQVFJay9HSDkyWDdXVHE5SnJ1RDhQenJkeFQweC9mVmg5SkxWaGdadkdIUlpRNXprNTc0YUE3eVd1TWc3bEg2T2w0Z3FnT0JDQ3c9PQo=",
-      "url": "https://github.com/kouji-dev/orrery-releases/releases/download/v0.30.14/Orrery.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUbE1PY1lBaHB5eFpvNU9MWUwrMkNRSnV2VXArSVV3NzVEb3ZGSjRPK1hnZDYwb1B4NVZPbVU5eEt2QW9UVUlTOVc2aHdmbEhEZ2dlQUdZMlg4eUk5MDN4YzVWVVk0T3cwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MDE2ODgzCWZpbGU6T3JyZXJ5LmFwcC50YXIuZ3oKUFk0bisrd2Yrc1FUc3FyQ2tmbzlOYTZBWTN6YXlJb3hlMExsQ2JiQmsyTEI0N1J0SGo0TXp4Q2JseWx4QWtpdmUxMUZUZ0dyS1BRc1hKTFYxSjZqQnc9PQo=",
+      "url": "https://github.com/kouji-dev/orrery-releases/releases/download/v0.30.15/Orrery.app.tar.gz"
     }
   },
-  "dmg": "https://github.com/kouji-dev/orrery-releases/releases/download/v0.30.14/Orrery_0.30.14_aarch64.dmg"
+  "dmg": "https://github.com/kouji-dev/orrery-releases/releases/download/v0.30.15/Orrery_0.30.15_aarch64.dmg"
 }
