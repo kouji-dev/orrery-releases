@@ -393,9 +393,9 @@
       "name": "Changes",
       "description": "Stage, commit, push and pull the agent's changes, with branches, stashes and a diff per hunk.",
       "author": "kouji-dev",
-      "source": "github:kouji-dev/orrery-releases#changes@0.1.1",
+      "source": "github:kouji-dev/orrery-releases#changes@0.1.2",
       "repository": "https://github.com/kouji-dev/orrery-releases",
-      "version": "0.1.1",
+      "version": "0.1.2",
       "kinds": [
         "ui"
       ],
@@ -409,7 +409,7 @@
       ],
       "builtin": false,
       "added": "2026-12-07",
-      "updated": "2026-12-07"
+      "updated": "2026-12-11"
     },
     {
       "id": "files",
