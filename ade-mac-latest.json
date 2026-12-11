@@ -1,11 +1,12 @@
 {
-  "version": "0.30.12",
-  "notes": "- A web page beside a session: the globe on a session's header opens a browser pane right of it, with Back, Forward, Reload, an address, History and Open in your browser. It moves, groups and is saved like any pane.\n- In a web pane, `Ctrl+L` selects the address, `Ctrl+R` reloads, `Ctrl+H` opens History, and `Alt+Left` and `Alt+Right` go back and forward.\n- Files, Changes and the other views work on a stopped session too: they follow the session's folder whether its agent runs or not.\n- This version is for the Mac only; Windows gets these changes with the next one.",
-  "pub_date": "2026-12-10T09:01:28.852Z",
+  "version": "0.30.13",
+  "notes": "- The top bar's tabs are now your open folders, and a strip under it holds the session tabs of the folder in front. A press on a folder tab shows only that folder's sessions.\n- The sidebar lists folders only. A press on a folder opens its tab; the list at the start of the strip opens a session that has no tab.\n- Every session is in a folder: one that had none is now in a folder named home. This is done once, when you update.\n- The app reopens as you left it: the same folder tabs, the same folder in front, and the tab each folder last showed.\n- `Ctrl+Alt+PageDown` and `Ctrl+Alt+PageUp` go to the next and the previous folder.\n- A session's state (running, needs you, stopped) is shown on its tab, and its actions are in the tab's menu.\n- New session picks the folder in front; there is no \"No folder\" choice any more.\n- A terminal beside a web page takes the keyboard back when you click it.\n- Windows gets the web page beside a session and views on stopped sessions, released for the Mac in 0.30.12.",
+  "pub_date": "2026-12-11T09:10:37.010Z",
   "platforms": {
     "darwin-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUbE1PY1lBaHB5eFprdGpQeStCRFk2UmMwdjdieE54TGdCcXRQNjFpVXpJS2FBVFFmV2VpTXRrSXY4UitRb1ZDQjlvQitCUEt6NlFvZk1qMVBTRUJqZnYwanVEbzIvbUFrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2ODkzMjE1CWZpbGU6T3JyZXJ5LmFwcC50YXIuZ3oKbWI0QWhldmw2eVVVT1dZQkwxMlZWYTNPb1NJOTZwTjVzSFZaSXI0aEEyaGNNOFdYZ3pkdTE1R0NGZncwQjF2UVRhYjkvWHFvMDBTMmF0S3ZBSUs0REE9PQo=",
-      "url": "https://github.com/kouji-dev/orrery-releases/releases/download/v0.30.12/Orrery.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUbE1PY1lBaHB5eGFmNkIxTWlVQk5XRDdlN3pOck9vMUR3Um9jTE9MakVORXVWYmMrOGgwc3UzaXd3QTlycVZSR2lpZGRuUFI1NlBzcVc0VUNwWVFVSWZJd3ByNkpjWXc4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2OTc5ODIxCWZpbGU6T3JyZXJ5LmFwcC50YXIuZ3oKTzBCaUpWSE80cWlHcVVJdlhNaWhQNmhZcVAwSkd4UUE2VWpscGpIYlBha08zeXJjVDVXaUpvOVlzcjl5UTBXNzh3M1BpbzRFSnhGVHltYW1qbDJnQUE9PQo=",
+      "url": "https://github.com/kouji-dev/orrery-releases/releases/download/v0.30.13/Orrery.app.tar.gz"
     }
-  }
+  },
+  "dmg": "https://github.com/kouji-dev/orrery-releases/releases/download/v0.30.13/Orrery_0.30.13_aarch64.dmg"
 }
