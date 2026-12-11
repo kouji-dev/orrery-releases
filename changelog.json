@@ -1,5 +1,68 @@
 [
   {
+    "tag": "v0.30.13",
+    "channel": "beta",
+    "date": "December 11, 2026",
+    "ref": "ec6e338",
+    "summary": "Folders are the top bar's tabs, with each folder's sessions as tabs under it",
+    "commits": [
+      {
+        "type": "feat",
+        "hash": "ec6e338",
+        "scope": "desktop",
+        "msg": "The top bar's tabs are your open folders, and a strip under it holds the session tabs of the folder in front"
+      },
+      {
+        "type": "feat",
+        "hash": "ec6e338",
+        "scope": "desktop",
+        "msg": "The sidebar lists folders only: a press on a folder opens its tab, and the list at the start of the strip opens a session that has no tab"
+      },
+      {
+        "type": "feat",
+        "hash": "ec6e338",
+        "scope": "desktop",
+        "msg": "Every session is in a folder: one that had none is now in a folder named home, done once when you update"
+      },
+      {
+        "type": "feat",
+        "hash": "ec6e338",
+        "scope": "desktop",
+        "msg": "The app reopens as you left it: the same folder tabs, the same folder in front, and the tab each folder last showed"
+      },
+      {
+        "type": "feat",
+        "hash": "ec6e338",
+        "scope": "desktop",
+        "msg": "Ctrl+Alt+PageDown and Ctrl+Alt+PageUp go to the next and the previous folder"
+      },
+      {
+        "type": "feat",
+        "hash": "ec6e338",
+        "scope": "desktop",
+        "msg": "A session's state is shown on its tab, and its actions are in the tab's menu"
+      },
+      {
+        "type": "fix",
+        "hash": "ec6e338",
+        "scope": "desktop",
+        "msg": "New session picks the folder in front; there is no \"No folder\" choice any more"
+      },
+      {
+        "type": "fix",
+        "hash": "ec6e338",
+        "scope": "desktop",
+        "msg": "A terminal beside a web page takes the keyboard back when you click it"
+      },
+      {
+        "type": "feat",
+        "hash": "ec6e338",
+        "scope": "desktop",
+        "msg": "Windows gets the web page beside a session and views on stopped sessions, released for the Mac in 0.30.12"
+      }
+    ]
+  },
+  {
     "tag": "v0.30.12",
     "channel": "beta",
     "date": "December 10, 2026",
