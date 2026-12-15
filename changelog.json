@@ -1,5 +1,62 @@
 [
   {
+    "tag": "v0.30.16",
+    "channel": "beta",
+    "date": "December 15, 2026",
+    "ref": "e5c7107",
+    "summary": "Orrery restarts its service by itself after an update, opens files in a web pane, and shows an icon for every file type",
+    "commits": [
+      {
+        "type": "feat",
+        "hash": "e5c7107",
+        "scope": "desktop",
+        "msg": "After an update, Orrery restarts its service by itself and opens your sessions again, each agent with its resume command. Settings › Updates can make it ask first."
+      },
+      {
+        "type": "feat",
+        "hash": "e5c7107",
+        "scope": "desktop",
+        "msg": "A web pane opens a file or a folder from your disk: type a path or a file:// address in its bar."
+      },
+      {
+        "type": "feat",
+        "hash": "e5c7107",
+        "scope": "desktop",
+        "msg": "Files and Changes show an icon for each file by its type: TypeScript, Rust, Java, Python, JSON, Markdown and many more."
+      },
+      {
+        "type": "fix",
+        "hash": "e5c7107",
+        "scope": "desktop",
+        "msg": "Changes lists the files inside a new folder, instead of showing the folder as one file."
+      },
+      {
+        "type": "fix",
+        "hash": "e5c7107",
+        "scope": "desktop",
+        "msg": "New session: picking a branch other than the one checked out always creates the session in a new worktree. It no longer refuses with \"turn In a new worktree on\"."
+      },
+      {
+        "type": "feat",
+        "hash": "e5c7107",
+        "scope": "desktop",
+        "msg": "Send feedback sends your message from its dialog; your mail app is still offered when it cannot go."
+      },
+      {
+        "type": "feat",
+        "hash": "e5c7107",
+        "scope": "desktop",
+        "msg": "Orrery sends its own errors to the Orrery team after 30 minutes, with the version and your system, never terminal text, keys or file contents. Settings › About › Send error reports turns it off."
+      },
+      {
+        "type": "fix",
+        "hash": "e5c7107",
+        "scope": "desktop",
+        "msg": "On Windows, an update shows its progress window between the app closing and opening again."
+      }
+    ]
+  },
+  {
     "tag": "v0.30.15",
     "channel": "beta",
     "date": "December 11, 2026",
