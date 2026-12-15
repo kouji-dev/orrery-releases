@@ -1,12 +1,12 @@
 {
-  "version": "0.30.15",
-  "notes": "- When an update is out, a popup at the bottom of the window offers What's new, Later and Update now, then shows the download in percent and Restarting. The top bar, What's new and Settings show the same progress.\n- On a Mac, ctrl+space and the shortcuts work while you type in a terminal or a view.\n- Esc closes Needs you, the Changes dialog, a pane's session list and Feedback even when a terminal has the keys, and cancels a tab drag.\n- A web page no longer stays lit or takes the pointer under a dialog, a screen or a menu.\n- Dialogs, the command palette, Go to, menus, tooltips and the find row share one look.\n- The loading screen always shows for a moment at start.\n- Selecting text with Shift held in a terminal is no longer cut short.",
-  "pub_date": "2026-12-11T19:22:23.035Z",
+  "version": "0.30.16",
+  "notes": "- After an update, Orrery restarts its service by itself and opens your sessions again, each agent with its resume command. Settings › Updates can make it ask first.\n- A web pane opens a file or a folder from your disk: type a path or a file:// address in its bar.\n- Files and Changes show an icon for each file by its type: TypeScript, Rust, Java, Python, JSON, Markdown and many more.\n- Changes lists the files inside a new folder, instead of showing the folder as one file.\n- New session: picking a branch other than the one checked out always creates the session in a new worktree. It no longer refuses with \"turn In a new worktree on\".\n- Send feedback sends your message from its dialog; your mail app is still offered when it cannot go.\n- Orrery sends its own errors to the Orrery team after 30 minutes, with the version and your system, never terminal text, keys or file contents. Settings › About › Send error reports turns it off.\n- On Windows, an update shows its progress window between the app closing and opening again.",
+  "pub_date": "2026-12-15T15:30:58.323Z",
   "platforms": {
     "darwin-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUbE1PY1lBaHB5eFpvNU9MWUwrMkNRSnV2VXArSVV3NzVEb3ZGSjRPK1hnZDYwb1B4NVZPbVU5eEt2QW9UVUlTOVc2aHdmbEhEZ2dlQUdZMlg4eUk5MDN4YzVWVVk0T3cwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MDE2ODgzCWZpbGU6T3JyZXJ5LmFwcC50YXIuZ3oKUFk0bisrd2Yrc1FUc3FyQ2tmbzlOYTZBWTN6YXlJb3hlMExsQ2JiQmsyTEI0N1J0SGo0TXp4Q2JseWx4QWtpdmUxMUZUZ0dyS1BRc1hKTFYxSjZqQnc9PQo=",
-      "url": "https://github.com/kouji-dev/orrery-releases/releases/download/v0.30.15/Orrery.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUbE1PY1lBaHB5eFoyN3BTeWsrQ0tlbExiTXZ6VzljVUtNbEZwd096KzFieXoxZ3NXS0lEZGJ2ZkR1bVpSajliTjZROHlvVXRMTS9xMlVXOUFJNWVCUzRhYVhYdHYzdGdnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MzQ4NTYxCWZpbGU6T3JyZXJ5LmFwcC50YXIuZ3oKRnBEU0lHazVZMHJuVldoSVA2b2lreUwxMlhLY1RrS0ZhREwvZ0VrNnFEZXc0dG5EWmVoOXNLSTRvbFpFWjdYTXpyaEZYTTJRcjQyeFJZbktSajZGQnc9PQo=",
+      "url": "https://github.com/kouji-dev/orrery-releases/releases/download/v0.30.16/Orrery.app.tar.gz"
     }
   },
-  "dmg": "https://github.com/kouji-dev/orrery-releases/releases/download/v0.30.15/Orrery_0.30.15_aarch64.dmg"
+  "dmg": "https://github.com/kouji-dev/orrery-releases/releases/download/v0.30.16/Orrery_0.30.16_aarch64.dmg"
 }
