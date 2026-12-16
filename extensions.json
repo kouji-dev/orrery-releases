@@ -393,9 +393,9 @@
       "name": "Changes",
       "description": "Stage, commit, push and pull the agent's changes, with branches, stashes and a diff per hunk.",
       "author": "kouji-dev",
-      "source": "github:kouji-dev/orrery-releases#changes@0.1.3",
+      "source": "github:kouji-dev/orrery-releases#changes@0.2.0",
       "repository": "https://github.com/kouji-dev/orrery-releases",
-      "version": "0.1.3",
+      "version": "0.2.0",
       "kinds": [
         "ui"
       ],
@@ -409,16 +409,16 @@
       ],
       "builtin": false,
       "added": "2026-12-07",
-      "updated": "2026-12-15"
+      "updated": "2026-12-16"
     },
     {
       "id": "files",
       "name": "Files",
-      "description": "A tree of the session's folder with each file's git status, and any file in it edited in a tab.",
+      "description": "A tree of the session's folder with each file's git status, and any file in it edited beside the session.",
       "author": "kouji-dev",
-      "source": "github:kouji-dev/orrery-releases#files@0.1.2",
+      "source": "github:kouji-dev/orrery-releases#files@0.2.0",
       "repository": "https://github.com/kouji-dev/orrery-releases",
-      "version": "0.1.2",
+      "version": "0.2.0",
       "kinds": [
         "ui"
       ],
@@ -433,7 +433,7 @@
       ],
       "builtin": false,
       "added": "2026-12-07",
-      "updated": "2026-12-15"
+      "updated": "2026-12-16"
     },
     {
       "id": "git-graph",
@@ -541,6 +541,28 @@
       "builtin": false,
       "added": "2026-12-07",
       "updated": "2026-12-07"
+    },
+    {
+      "id": "browser",
+      "name": "Browser",
+      "description": "Web pages and files of this computer beside a session, with an address bar, back, forward and history.",
+      "author": "kouji-dev",
+      "source": "github:kouji-dev/orrery-releases#browser@0.1.0",
+      "repository": "https://github.com/kouji-dev/orrery-releases",
+      "version": "0.1.0",
+      "kinds": [
+        "ui"
+      ],
+      "groups": [
+        "workspace"
+      ],
+      "capabilities": [
+        "web",
+        "ui"
+      ],
+      "builtin": false,
+      "added": "2026-12-16",
+      "updated": "2026-12-16"
     }
   ]
 }
