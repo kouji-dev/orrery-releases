@@ -1,12 +1,12 @@
 {
-  "version": "0.30.16",
-  "notes": "- After an update, Orrery restarts its service by itself and opens your sessions again, each agent with its resume command. Settings › Updates can make it ask first.\n- A web pane opens a file or a folder from your disk: type a path or a file:// address in its bar.\n- Files and Changes show an icon for each file by its type: TypeScript, Rust, Java, Python, JSON, Markdown and many more.\n- Changes lists the files inside a new folder, instead of showing the folder as one file.\n- New session: picking a branch other than the one checked out always creates the session in a new worktree. It no longer refuses with \"turn In a new worktree on\".\n- Send feedback sends your message from its dialog; your mail app is still offered when it cannot go.\n- Orrery sends its own errors to the Orrery team after 30 minutes, with the version and your system, never terminal text, keys or file contents. Settings › About › Send error reports turns it off.\n- On Windows, an update shows its progress window between the app closing and opening again.",
-  "pub_date": "2026-12-15T15:30:58.323Z",
+  "version": "0.30.18",
+  "notes": "- On Windows, an update installs in the background: the installer's window no longer shows between the app closing and opening again.",
+  "pub_date": "2026-12-17T09:35:40.679Z",
   "platforms": {
     "darwin-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUbE1PY1lBaHB5eFoyN3BTeWsrQ0tlbExiTXZ6VzljVUtNbEZwd096KzFieXoxZ3NXS0lEZGJ2ZkR1bVpSajliTjZROHlvVXRMTS9xMlVXOUFJNWVCUzRhYVhYdHYzdGdnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MzQ4NTYxCWZpbGU6T3JyZXJ5LmFwcC50YXIuZ3oKRnBEU0lHazVZMHJuVldoSVA2b2lreUwxMlhLY1RrS0ZhREwvZ0VrNnFEZXc0dG5EWmVoOXNLSTRvbFpFWjdYTXpyaEZYTTJRcjQyeFJZbktSajZGQnc9PQo=",
-      "url": "https://github.com/kouji-dev/orrery-releases/releases/download/v0.30.16/Orrery.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUbE1PY1lBaHB5eFhDQnEzUVBuN3YxV1lnOEJkMlZMbHUxZUdDWklhL1BVY2F3U25WdTRsdm5LTks2WkdIektkaEk0bWQ1eWtvWHdQU3lrVFpIWmNOcmVodU5iOHV6MHdvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NTAwMTA3CWZpbGU6T3JyZXJ5LmFwcC50YXIuZ3oKVnl0bkE2WUo3ckxaSFZZS084R3ZVNUM1WHpPeEFyUUdFZ2JmVTJhZytlSVNudFFlRGJ6cFhGSU5ic052SnlRYzRMeEVnN2ZCM0FPcTR1TUUwNm9OQ0E9PQo=",
+      "url": "https://github.com/kouji-dev/orrery-releases/releases/download/v0.30.18/Orrery.app.tar.gz"
     }
   },
-  "dmg": "https://github.com/kouji-dev/orrery-releases/releases/download/v0.30.16/Orrery_0.30.16_aarch64.dmg"
+  "dmg": "https://github.com/kouji-dev/orrery-releases/releases/download/v0.30.18/Orrery_0.30.18_aarch64.dmg"
 }
