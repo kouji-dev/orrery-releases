@@ -1,5 +1,20 @@
 [
   {
+    "tag": "v0.30.18",
+    "channel": "beta",
+    "date": "December 17, 2026",
+    "ref": "97f322a",
+    "summary": "Updates on Windows install in the background",
+    "commits": [
+      {
+        "type": "fix",
+        "hash": "97f322a",
+        "scope": "desktop",
+        "msg": "On Windows, an update installs in the background: the installer's window no longer shows between the app closing and opening again."
+      }
+    ]
+  },
+  {
     "tag": "v0.30.17",
     "channel": "beta",
     "date": "December 16, 2026",
