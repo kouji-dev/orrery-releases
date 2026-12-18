@@ -371,9 +371,9 @@
       "name": "Backlog",
       "description": "Keep a list of tickets for each project and start an agent on any of them.",
       "author": "kouji-dev",
-      "source": "github:kouji-dev/orrery-releases#backlog@0.1.0",
+      "source": "github:kouji-dev/orrery-releases#backlog@0.1.2",
       "repository": "https://github.com/kouji-dev/orrery-releases",
-      "version": "0.1.0",
+      "version": "0.1.2",
       "kinds": [
         "ui"
       ],
@@ -386,16 +386,16 @@
       ],
       "builtin": false,
       "added": "2026-12-07",
-      "updated": "2026-12-07"
+      "updated": "2026-12-18"
     },
     {
       "id": "changes",
       "name": "Changes",
-      "description": "Stage, commit, push and pull the agent's changes, with branches, stashes and a diff per hunk.",
+      "description": "Every file the agent changed with its diff; agents and the terminal app can also stage, commit and push.",
       "author": "kouji-dev",
-      "source": "github:kouji-dev/orrery-releases#changes@0.2.0",
+      "source": "github:kouji-dev/orrery-releases#changes@0.2.3",
       "repository": "https://github.com/kouji-dev/orrery-releases",
-      "version": "0.2.0",
+      "version": "0.2.3",
       "kinds": [
         "ui"
       ],
@@ -409,16 +409,16 @@
       ],
       "builtin": false,
       "added": "2026-12-07",
-      "updated": "2026-12-16"
+      "updated": "2026-12-18"
     },
     {
       "id": "files",
       "name": "Files",
       "description": "A tree of the session's folder with each file's git status, and any file in it edited beside the session.",
       "author": "kouji-dev",
-      "source": "github:kouji-dev/orrery-releases#files@0.2.0",
+      "source": "github:kouji-dev/orrery-releases#files@0.2.3",
       "repository": "https://github.com/kouji-dev/orrery-releases",
-      "version": "0.2.0",
+      "version": "0.2.3",
       "kinds": [
         "ui"
       ],
@@ -433,16 +433,16 @@
       ],
       "builtin": false,
       "added": "2026-12-07",
-      "updated": "2026-12-16"
+      "updated": "2026-12-18"
     },
     {
       "id": "git-graph",
       "name": "Git graph",
       "description": "The branches and history of the agent's repository as a graph, with each commit's changes and diffs.",
       "author": "kouji-dev",
-      "source": "github:kouji-dev/orrery-releases#git-graph@0.1.0",
+      "source": "github:kouji-dev/orrery-releases#git-graph@0.1.1",
       "repository": "https://github.com/kouji-dev/orrery-releases",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "kinds": [
         "ui"
       ],
@@ -450,20 +450,21 @@
         "workspace"
       ],
       "capabilities": [
-        "spawn"
+        "spawn",
+        "read"
       ],
       "builtin": false,
       "added": "2026-12-07",
-      "updated": "2026-12-07"
+      "updated": "2026-12-18"
     },
     {
       "id": "pull-requests",
       "name": "Pull requests",
       "description": "The pull requests of the agent's repository in a tab: create one from its branch, see checks and reviews.",
       "author": "kouji-dev",
-      "source": "github:kouji-dev/orrery-releases#pull-requests@0.1.0",
+      "source": "github:kouji-dev/orrery-releases#pull-requests@0.1.1",
       "repository": "https://github.com/kouji-dev/orrery-releases",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "kinds": [
         "ui"
       ],
@@ -471,20 +472,22 @@
         "workspace"
       ],
       "capabilities": [
-        "spawn"
+        "spawn",
+        "read",
+        "ui"
       ],
       "builtin": false,
       "added": "2026-12-07",
-      "updated": "2026-12-07"
+      "updated": "2026-12-18"
     },
     {
       "id": "review",
       "name": "Review",
       "description": "Read the agent's changes a hunk at a time, comment on each, and send the comments to the agent.",
       "author": "kouji-dev",
-      "source": "github:kouji-dev/orrery-releases#review@0.1.0",
+      "source": "github:kouji-dev/orrery-releases#review@0.1.2",
       "repository": "https://github.com/kouji-dev/orrery-releases",
-      "version": "0.1.0",
+      "version": "0.1.2",
       "kinds": [
         "ui"
       ],
@@ -492,20 +495,21 @@
         "workspace"
       ],
       "capabilities": [
-        "spawn"
+        "spawn",
+        "read"
       ],
       "builtin": false,
       "added": "2026-12-07",
-      "updated": "2026-12-07"
+      "updated": "2026-12-18"
     },
     {
       "id": "search",
       "name": "Search",
       "description": "Find and replace a text in every file of the agent's folder, in a tab, with the line of each match.",
       "author": "kouji-dev",
-      "source": "github:kouji-dev/orrery-releases#search@0.1.0",
+      "source": "github:kouji-dev/orrery-releases#search@0.1.1",
       "repository": "https://github.com/kouji-dev/orrery-releases",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "kinds": [
         "ui"
       ],
@@ -519,16 +523,16 @@
       ],
       "builtin": false,
       "added": "2026-12-07",
-      "updated": "2026-12-07"
+      "updated": "2026-12-18"
     },
     {
       "id": "worktrees",
       "name": "Worktrees",
       "description": "See the worktrees of the agent's repository, and make one for a new branch to start another agent in.",
       "author": "kouji-dev",
-      "source": "github:kouji-dev/orrery-releases#worktrees@0.1.0",
+      "source": "github:kouji-dev/orrery-releases#worktrees@0.1.2",
       "repository": "https://github.com/kouji-dev/orrery-releases",
-      "version": "0.1.0",
+      "version": "0.1.2",
       "kinds": [
         "ui"
       ],
@@ -536,20 +540,21 @@
         "workspace"
       ],
       "capabilities": [
-        "spawn"
+        "spawn",
+        "read"
       ],
       "builtin": false,
       "added": "2026-12-07",
-      "updated": "2026-12-07"
+      "updated": "2026-12-18"
     },
     {
       "id": "browser",
       "name": "Browser",
       "description": "Web pages and files of this computer beside a session, with an address bar, back, forward and history.",
       "author": "kouji-dev",
-      "source": "github:kouji-dev/orrery-releases#browser@0.1.0",
+      "source": "github:kouji-dev/orrery-releases#browser@0.1.1",
       "repository": "https://github.com/kouji-dev/orrery-releases",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "kinds": [
         "ui"
       ],
@@ -562,7 +567,7 @@
       ],
       "builtin": false,
       "added": "2026-12-16",
-      "updated": "2026-12-16"
+      "updated": "2026-12-18"
     }
   ]
 }
