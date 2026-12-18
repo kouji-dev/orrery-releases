@@ -1,5 +1,122 @@
 [
   {
+    "tag": "v0.30.20",
+    "channel": "beta",
+    "date": "December 18, 2026",
+    "ref": "16d5eb4",
+    "summary": "A view's button shows when it is reading, an agent can send feedback for you, and an update no longer stops a view that gained a permission",
+    "commits": [
+      {
+        "type": "feat",
+        "hash": "16d5eb4",
+        "scope": "desktop",
+        "msg": "A view's button on a pane shows its state: a count, a turning ring while it reads, or a mark when the read failed. Changes uses it, so you see when it is reading git."
+      },
+      {
+        "type": "feat",
+        "hash": "16d5eb4",
+        "scope": "desktop",
+        "msg": "Changes has a Refresh button in its header, with the r key."
+      },
+      {
+        "type": "feat",
+        "hash": "16d5eb4",
+        "scope": "desktop",
+        "msg": "Deleting a file in Files moves it to the system trash. Deleting a session can be undone from the footer for a few seconds."
+      },
+      {
+        "type": "feat",
+        "hash": "16d5eb4",
+        "scope": "desktop",
+        "msg": "A hand edit to config-ade.toml is taken while the app is open: keys, layout, theme and mode change without a restart."
+      },
+      {
+        "type": "feat",
+        "hash": "16d5eb4",
+        "scope": "desktop",
+        "msg": "Orrery asks before it quits while sessions are running."
+      },
+      {
+        "type": "feat",
+        "hash": "16d5eb4",
+        "scope": "desktop",
+        "msg": "A Mac key preset, and a \"Send error reports\" tick on the Welcome screen."
+      },
+      {
+        "type": "feat",
+        "hash": "16d5eb4",
+        "scope": "desktop",
+        "msg": "An agent can send feedback for you with orrery command run orrery.feedback. Orrery shows the whole message and asks you each time; nothing is sent without your Send."
+      },
+      {
+        "type": "fix",
+        "hash": "16d5eb4",
+        "scope": "desktop",
+        "msg": "Installing or updating an extension accepts what its views ask for. Views that gained a permission in an update no longer stop working."
+      },
+      {
+        "type": "fix",
+        "hash": "16d5eb4",
+        "scope": "desktop",
+        "msg": "Fewer false error reports: a file that does not exist yet (an empty Backlog) is no longer reported as an error."
+      },
+      {
+        "type": "fix",
+        "hash": "16d5eb4",
+        "scope": "desktop",
+        "msg": "A broken config-ade.toml no longer lets feedback fall back to the default service: the dialog says which line to fix."
+      },
+      {
+        "type": "feat",
+        "hash": "16d5eb4",
+        "scope": "desktop",
+        "msg": "Search, Backlog, Review and Worktrees offer their actions to agents. Row menus open from the keyboard."
+      },
+      {
+        "type": "feat",
+        "hash": "16d5eb4",
+        "scope": "desktop",
+        "msg": "One look for every view: the same focus ring, sizes, empty and loading states across Files, Changes, Review and the rest."
+      },
+      {
+        "type": "feat",
+        "hash": "16d5eb4",
+        "scope": "desktop",
+        "msg": "For extension authors: an icon on a pane's view, a count on a tab, a notice with one action, desk.self.status for the pane's button, a Markdown image helper, orrery ext check, and [pack] exclude. @getorrery/app is on npm."
+      },
+      {
+        "type": "fix",
+        "hash": "16d5eb4",
+        "scope": "desktop",
+        "msg": "Files and Changes keep noticing changes after an update. Before, once Orrery replaced its service they stopped seeing new and edited files until the app was restarted."
+      },
+      {
+        "type": "fix",
+        "hash": "16d5eb4",
+        "scope": "desktop",
+        "msg": "Changes reads git again every time you open it, and \"No changes\" has a Refresh button."
+      },
+      {
+        "type": "fix",
+        "hash": "16d5eb4",
+        "scope": "desktop",
+        "msg": "Files and Changes no longer miss changes made while a build writes many files."
+      },
+      {
+        "type": "fix",
+        "hash": "16d5eb4",
+        "scope": "desktop",
+        "msg": "While the service from before an update is still running, a view that needs the new one says so and how to restart it, instead of a raw error."
+      },
+      {
+        "type": "fix",
+        "hash": "16d5eb4",
+        "scope": "desktop",
+        "msg": "Fewer false error reports: pasting with an empty clipboard, and a view's call made while the service restarts, are no longer sent."
+      }
+    ]
+  },
+  {
     "tag": "v0.30.18",
     "channel": "beta",
     "date": "December 17, 2026",
