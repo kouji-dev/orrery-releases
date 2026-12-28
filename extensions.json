@@ -6,77 +6,104 @@
       "name": "ACP agents",
       "description": "Run agents such as Claude Code, Codex, Gemini CLI and Pi inside Orrery's chat.",
       "author": "kouji-dev",
-      "source": "github:kouji-dev/orrery-releases#acp@0.5.0",
+      "source": "github:kouji-dev/orrery-releases#acp@0.6.1",
       "repository": "https://github.com/kouji-dev/orrery-releases",
-      "version": "0.5.0",
+      "version": "0.6.1",
       "kinds": [],
+      "groups": [],
       "capabilities": [],
       "builtin": true,
+      "release": {
+        "tag": "harness-v0.6.1",
+        "lang": "rust"
+      },
       "added": "2026-11-11",
-      "updated": "2026-11-13"
+      "updated": "2026-12-28"
     },
     {
       "id": "agents",
       "name": "Agents",
       "description": "Agents written as Markdown files, each one a slash command, plus /agents to create and list them.",
       "author": "kouji-dev",
-      "source": "github:kouji-dev/orrery-releases#agents@0.5.0",
+      "source": "github:kouji-dev/orrery-releases#agents@0.6.1",
       "repository": "https://github.com/kouji-dev/orrery-releases",
-      "version": "0.5.0",
+      "version": "0.6.1",
       "kinds": [],
+      "groups": [],
       "capabilities": [
         "read",
         "write"
       ],
       "builtin": true,
+      "release": {
+        "tag": "harness-v0.6.1",
+        "lang": "rust"
+      },
       "added": "2026-11-02",
-      "updated": "2026-11-13"
+      "updated": "2026-12-28"
     },
     {
       "id": "agents-default",
       "name": "Default agents",
       "description": "The planner, executor, verifier, compactor and summariser agents Orrery starts with.",
       "author": "kouji-dev",
-      "source": "github:kouji-dev/orrery-releases#agents-default@0.5.0",
+      "source": "github:kouji-dev/orrery-releases#agents-default@0.6.1",
       "repository": "https://github.com/kouji-dev/orrery-releases",
-      "version": "0.5.0",
+      "version": "0.6.1",
       "kinds": [
         "agents"
       ],
+      "groups": [
+        "agent"
+      ],
       "capabilities": [],
       "builtin": true,
+      "release": {
+        "tag": "harness-v0.6.1",
+        "lang": "rust"
+      },
       "added": "2026-11-02",
-      "updated": "2026-11-13"
+      "updated": "2026-12-28"
     },
     {
       "id": "anthropic",
       "name": "Anthropic",
       "description": "Claude models through the Anthropic Messages API, with tool use, prompt caching and usage.",
       "author": "kouji-dev",
-      "source": "github:kouji-dev/orrery-releases#anthropic@0.5.0",
+      "source": "github:kouji-dev/orrery-releases#anthropic@0.6.1",
       "repository": "https://github.com/kouji-dev/orrery-releases",
-      "version": "0.5.0",
+      "version": "0.6.1",
       "kinds": [
         "provider"
+      ],
+      "groups": [
+        "agent"
       ],
       "capabilities": [
         "net",
         "creds"
       ],
       "builtin": true,
+      "release": {
+        "tag": "harness-v0.6.1",
+        "lang": "rust"
+      },
       "added": "2026-11-02",
-      "updated": "2026-11-13"
+      "updated": "2026-12-28"
     },
     {
       "id": "builtin",
       "name": "Built-in tools",
       "description": "Read, write, edit, bash, grep and glob: the file and shell tools an agent works with.",
       "author": "kouji-dev",
-      "source": "github:kouji-dev/orrery-releases#builtin@0.5.0",
+      "source": "github:kouji-dev/orrery-releases#builtin@0.6.1",
       "repository": "https://github.com/kouji-dev/orrery-releases",
-      "version": "0.5.0",
+      "version": "0.6.1",
       "kinds": [
         "tools"
+      ],
+      "groups": [
+        "agent"
       ],
       "capabilities": [
         "read",
@@ -84,74 +111,174 @@
         "spawn"
       ],
       "builtin": true,
+      "release": {
+        "tag": "harness-v0.6.1",
+        "lang": "rust"
+      },
       "added": "2026-11-02",
-      "updated": "2026-11-13"
+      "updated": "2026-12-28"
     },
     {
       "id": "claude-code",
       "name": "Claude Code (experimental)",
       "description": "Run Orrery's agent on your own Claude Code login; experimental, so it can break or change billing.",
       "author": "kouji-dev",
-      "source": "github:kouji-dev/orrery-releases#claude-code@0.5.0",
+      "source": "github:kouji-dev/orrery-releases#claude-code@0.6.1",
       "repository": "https://github.com/kouji-dev/orrery-releases",
-      "version": "0.5.0",
+      "version": "0.6.1",
       "kinds": [
         "provider"
+      ],
+      "groups": [
+        "workspace",
+        "agent"
       ],
       "capabilities": [
         "spawn"
       ],
       "builtin": true,
+      "release": {
+        "tag": "harness-v0.6.1",
+        "lang": "rust"
+      },
       "added": "2026-11-06",
-      "updated": "2026-11-13"
+      "updated": "2026-12-28"
+    },
+    {
+      "id": "codex",
+      "name": "Codex",
+      "description": "Run the Codex CLI in a tab of the desktop app, beside your other agents and their views.",
+      "author": "kouji-dev",
+      "source": "github:kouji-dev/orrery-releases#codex@0.6.1",
+      "repository": "https://github.com/kouji-dev/orrery-releases",
+      "version": "0.6.1",
+      "kinds": [],
+      "groups": [
+        "workspace"
+      ],
+      "capabilities": [
+        "spawn"
+      ],
+      "builtin": true,
+      "release": {
+        "tag": "harness-v0.6.1",
+        "lang": "none"
+      },
+      "added": "2026-12-28",
+      "updated": "2026-12-28"
+    },
+    {
+      "id": "copilot",
+      "name": "GitHub Copilot",
+      "description": "Run the GitHub Copilot CLI in a tab of the desktop app, beside your other agents and their views.",
+      "author": "kouji-dev",
+      "source": "github:kouji-dev/orrery-releases#copilot@0.6.1",
+      "repository": "https://github.com/kouji-dev/orrery-releases",
+      "version": "0.6.1",
+      "kinds": [],
+      "groups": [
+        "workspace"
+      ],
+      "capabilities": [
+        "spawn"
+      ],
+      "builtin": true,
+      "release": {
+        "tag": "harness-v0.6.1",
+        "lang": "none"
+      },
+      "added": "2026-12-28",
+      "updated": "2026-12-28"
+    },
+    {
+      "id": "cursor",
+      "name": "Cursor",
+      "description": "Run the Cursor CLI agent in a tab of the desktop app, beside your other agents and their views.",
+      "author": "kouji-dev",
+      "source": "github:kouji-dev/orrery-releases#cursor@0.6.1",
+      "repository": "https://github.com/kouji-dev/orrery-releases",
+      "version": "0.6.1",
+      "kinds": [],
+      "groups": [
+        "workspace"
+      ],
+      "capabilities": [
+        "spawn"
+      ],
+      "builtin": true,
+      "release": {
+        "tag": "harness-v0.6.1",
+        "lang": "none"
+      },
+      "added": "2026-12-28",
+      "updated": "2026-12-28"
     },
     {
       "id": "fixture",
       "name": "Fixture provider",
       "description": "Replays a recorded model stream from a file, for tests and demos with no API key.",
       "author": "kouji-dev",
-      "source": "github:kouji-dev/orrery-releases#fixture@0.5.0",
+      "source": "github:kouji-dev/orrery-releases#fixture@0.6.1",
       "repository": "https://github.com/kouji-dev/orrery-releases",
-      "version": "0.5.0",
+      "version": "0.6.1",
       "kinds": [
         "provider"
+      ],
+      "groups": [
+        "agent"
       ],
       "capabilities": [
         "read"
       ],
       "builtin": true,
+      "release": {
+        "tag": "harness-v0.6.1",
+        "lang": "rust"
+      },
       "added": "2026-11-02",
-      "updated": "2026-11-13"
+      "updated": "2026-12-28"
     },
     {
       "id": "gemini",
       "name": "Gemini",
       "description": "Google Gemini models through the native Gemini API, with one host and one key.",
       "author": "kouji-dev",
-      "source": "github:kouji-dev/orrery-releases#gemini@0.5.0",
+      "source": "github:kouji-dev/orrery-releases#gemini@0.6.1",
       "repository": "https://github.com/kouji-dev/orrery-releases",
-      "version": "0.5.0",
+      "version": "0.6.1",
       "kinds": [
         "provider"
       ],
+      "groups": [
+        "workspace",
+        "agent"
+      ],
       "capabilities": [
+        "spawn",
         "net",
         "creds"
       ],
       "builtin": true,
+      "release": {
+        "tag": "harness-v0.6.1",
+        "lang": "rust"
+      },
       "added": "2026-11-02",
-      "updated": "2026-11-13"
+      "updated": "2026-12-28"
     },
     {
       "id": "git",
       "name": "Git",
       "description": "Git status, diffs, commits and branches as agent tools, without a git install.",
       "author": "kouji-dev",
-      "source": "github:kouji-dev/orrery-releases#git@0.5.0",
+      "source": "github:kouji-dev/orrery-releases#git@0.6.1",
       "repository": "https://github.com/kouji-dev/orrery-releases",
-      "version": "0.5.0",
+      "version": "0.6.1",
       "kinds": [
         "tools"
+      ],
+      "groups": [
+        "agent"
       ],
       "capabilities": [
         "read",
@@ -159,212 +286,368 @@
         "spawn"
       ],
       "builtin": true,
+      "release": {
+        "tag": "harness-v0.6.1",
+        "lang": "rust"
+      },
       "added": "2026-11-02",
-      "updated": "2026-11-13"
+      "updated": "2026-12-28"
     },
     {
       "id": "graders",
       "name": "Graders",
       "description": "Grade a run by a command, an assertion or a model, for evals and checks.",
       "author": "kouji-dev",
-      "source": "github:kouji-dev/orrery-releases#graders@0.5.0",
+      "source": "github:kouji-dev/orrery-releases#graders@0.6.1",
       "repository": "https://github.com/kouji-dev/orrery-releases",
-      "version": "0.5.0",
+      "version": "0.6.1",
       "kinds": [],
+      "groups": [
+        "agent"
+      ],
       "capabilities": [
         "spawn",
         "read"
       ],
       "builtin": true,
+      "release": {
+        "tag": "harness-v0.6.1",
+        "lang": "rust"
+      },
       "added": "2026-11-02",
-      "updated": "2026-11-13"
+      "updated": "2026-12-28"
     },
     {
       "id": "lsp",
       "name": "LSP",
-      "description": "Hover, definitions, references and diagnostics from your language servers.",
+      "description": "Edit files with your language servers' diagnostics, outline and definitions, and give the agent the same.",
       "author": "kouji-dev",
-      "source": "github:kouji-dev/orrery-releases#lsp@0.5.0",
+      "source": "github:kouji-dev/orrery-releases#lsp@0.6.1",
       "repository": "https://github.com/kouji-dev/orrery-releases",
-      "version": "0.5.0",
+      "version": "0.6.1",
       "kinds": [
-        "tools"
+        "tools",
+        "ui"
+      ],
+      "groups": [
+        "workspace",
+        "agent"
       ],
       "capabilities": [
         "read",
-        "spawn"
+        "spawn",
+        "write"
       ],
       "builtin": true,
+      "release": {
+        "tag": "harness-v0.6.1",
+        "lang": "rust"
+      },
       "added": "2026-11-02",
-      "updated": "2026-11-13"
+      "updated": "2026-12-28"
     },
     {
       "id": "ollama",
       "name": "Ollama",
       "description": "Local models served by Ollama on this machine, with no key and no network.",
       "author": "kouji-dev",
-      "source": "github:kouji-dev/orrery-releases#ollama@0.5.0",
+      "source": "github:kouji-dev/orrery-releases#ollama@0.6.1",
       "repository": "https://github.com/kouji-dev/orrery-releases",
-      "version": "0.5.0",
+      "version": "0.6.1",
       "kinds": [
         "provider"
+      ],
+      "groups": [
+        "agent"
       ],
       "capabilities": [
         "net"
       ],
       "builtin": true,
+      "release": {
+        "tag": "harness-v0.6.1",
+        "lang": "rust"
+      },
       "added": "2026-11-02",
-      "updated": "2026-11-13"
+      "updated": "2026-12-28"
     },
     {
       "id": "openai",
       "name": "OpenAI",
       "description": "OpenAI models through the Responses API, with reasoning carried across turns.",
       "author": "kouji-dev",
-      "source": "github:kouji-dev/orrery-releases#openai@0.5.0",
+      "source": "github:kouji-dev/orrery-releases#openai@0.6.1",
       "repository": "https://github.com/kouji-dev/orrery-releases",
-      "version": "0.5.0",
+      "version": "0.6.1",
       "kinds": [
         "provider"
+      ],
+      "groups": [
+        "agent"
       ],
       "capabilities": [
         "net",
         "creds"
       ],
       "builtin": true,
+      "release": {
+        "tag": "harness-v0.6.1",
+        "lang": "rust"
+      },
       "added": "2026-11-02",
-      "updated": "2026-11-13"
+      "updated": "2026-12-28"
     },
     {
       "id": "openai-compat",
       "name": "OpenAI-compatible",
       "description": "Any OpenAI-compatible chat endpoint you point it at, local or hosted.",
       "author": "kouji-dev",
-      "source": "github:kouji-dev/orrery-releases#openai-compat@0.5.0",
+      "source": "github:kouji-dev/orrery-releases#openai-compat@0.6.1",
       "repository": "https://github.com/kouji-dev/orrery-releases",
-      "version": "0.5.0",
+      "version": "0.6.1",
       "kinds": [
         "provider"
+      ],
+      "groups": [
+        "agent"
       ],
       "capabilities": [
         "net",
         "creds"
       ],
       "builtin": true,
+      "release": {
+        "tag": "harness-v0.6.1",
+        "lang": "rust"
+      },
       "added": "2026-11-02",
-      "updated": "2026-11-13"
+      "updated": "2026-12-28"
+    },
+    {
+      "id": "orrery",
+      "name": "Orrery",
+      "description": "Run Orrery's own agent in a tab of the desktop app, beside your other agents and their views.",
+      "author": "kouji-dev",
+      "source": "github:kouji-dev/orrery-releases#orrery@0.6.1",
+      "repository": "https://github.com/kouji-dev/orrery-releases",
+      "version": "0.6.1",
+      "kinds": [],
+      "groups": [
+        "workspace"
+      ],
+      "capabilities": [
+        "spawn"
+      ],
+      "builtin": true,
+      "release": {
+        "tag": "harness-v0.6.1",
+        "lang": "none"
+      },
+      "added": "2026-12-28",
+      "updated": "2026-12-28"
+    },
+    {
+      "id": "performance",
+      "name": "Performance",
+      "description": "What Orrery costs on this computer: CPU, memory and a frame's time, with every process it runs.",
+      "author": "kouji-dev",
+      "source": "github:kouji-dev/orrery-releases#performance@0.6.1",
+      "repository": "https://github.com/kouji-dev/orrery-releases",
+      "version": "0.6.1",
+      "kinds": [
+        "ui"
+      ],
+      "groups": [
+        "workspace"
+      ],
+      "capabilities": [
+        "read"
+      ],
+      "builtin": true,
+      "release": {
+        "tag": "harness-v0.6.1",
+        "lang": "none"
+      },
+      "added": "2026-12-28",
+      "updated": "2026-12-28"
+    },
+    {
+      "id": "pi",
+      "name": "pi",
+      "description": "Run the pi coding agent in a tab of the desktop app, beside your other agents and their views.",
+      "author": "kouji-dev",
+      "source": "github:kouji-dev/orrery-releases#pi@0.6.1",
+      "repository": "https://github.com/kouji-dev/orrery-releases",
+      "version": "0.6.1",
+      "kinds": [],
+      "groups": [
+        "workspace"
+      ],
+      "capabilities": [
+        "spawn"
+      ],
+      "builtin": true,
+      "release": {
+        "tag": "harness-v0.6.1",
+        "lang": "none"
+      },
+      "added": "2026-12-28",
+      "updated": "2026-12-28"
     },
     {
       "id": "ratatui",
       "name": "Terminal UI",
       "description": "The default terminal interface: the conversation, prompts, panes and keys.",
       "author": "kouji-dev",
-      "source": "github:kouji-dev/orrery-releases#ratatui@0.5.0",
+      "source": "github:kouji-dev/orrery-releases#ratatui@0.6.1",
       "repository": "https://github.com/kouji-dev/orrery-releases",
-      "version": "0.5.0",
+      "version": "0.6.1",
       "kinds": [
         "client"
       ],
+      "groups": [
+        "agent"
+      ],
       "capabilities": [],
       "builtin": true,
+      "release": {
+        "tag": "harness-v0.6.1",
+        "lang": "rust"
+      },
       "added": "2026-11-02",
-      "updated": "2026-11-13"
+      "updated": "2026-12-28"
     },
     {
       "id": "subagents",
       "name": "Sub-agents",
       "description": "Lets an agent start sub-agents for parallel work, with limits on how many and how deep.",
       "author": "kouji-dev",
-      "source": "github:kouji-dev/orrery-releases#subagents@0.5.0",
+      "source": "github:kouji-dev/orrery-releases#subagents@0.6.1",
       "repository": "https://github.com/kouji-dev/orrery-releases",
-      "version": "0.5.0",
+      "version": "0.6.1",
       "kinds": [
         "tools"
       ],
+      "groups": [
+        "agent"
+      ],
       "capabilities": [],
       "builtin": true,
+      "release": {
+        "tag": "harness-v0.6.1",
+        "lang": "rust"
+      },
       "added": "2026-11-02",
-      "updated": "2026-11-13"
+      "updated": "2026-12-28"
     },
     {
       "id": "theme",
       "name": "Theme",
       "description": "Switch the colour theme with a command, and a worked example of shared state and actions.",
       "author": "kouji-dev",
-      "source": "github:kouji-dev/orrery-releases#theme@0.5.0",
+      "source": "github:kouji-dev/orrery-releases#theme@0.6.1",
       "repository": "https://github.com/kouji-dev/orrery-releases",
-      "version": "0.5.0",
+      "version": "0.6.1",
       "kinds": [],
+      "groups": [],
       "capabilities": [],
       "builtin": true,
+      "release": {
+        "tag": "harness-v0.6.1",
+        "lang": "rust"
+      },
       "added": "2026-11-02",
-      "updated": "2026-11-13"
+      "updated": "2026-12-28"
     },
     {
       "id": "views-default",
       "name": "Default views",
       "description": "How replies, tool calls, consent prompts and errors are shown in a session.",
       "author": "kouji-dev",
-      "source": "github:kouji-dev/orrery-releases#views-default@0.5.0",
+      "source": "github:kouji-dev/orrery-releases#views-default@0.6.1",
       "repository": "https://github.com/kouji-dev/orrery-releases",
-      "version": "0.5.0",
+      "version": "0.6.1",
       "kinds": [
         "ui"
       ],
+      "groups": [],
       "capabilities": [],
       "builtin": true,
+      "release": {
+        "tag": "harness-v0.6.1",
+        "lang": "rust"
+      },
       "added": "2026-11-02",
-      "updated": "2026-11-13"
+      "updated": "2026-12-28"
     },
     {
       "id": "vllm",
       "name": "vLLM",
       "description": "Models served by a local vLLM server, with no key and no other network.",
       "author": "kouji-dev",
-      "source": "github:kouji-dev/orrery-releases#vllm@0.5.0",
+      "source": "github:kouji-dev/orrery-releases#vllm@0.6.1",
       "repository": "https://github.com/kouji-dev/orrery-releases",
-      "version": "0.5.0",
+      "version": "0.6.1",
       "kinds": [
         "provider"
+      ],
+      "groups": [
+        "agent"
       ],
       "capabilities": [
         "net"
       ],
       "builtin": true,
+      "release": {
+        "tag": "harness-v0.6.1",
+        "lang": "rust"
+      },
       "added": "2026-11-02",
-      "updated": "2026-11-13"
+      "updated": "2026-12-28"
     },
     {
       "id": "web",
       "name": "Web",
       "description": "Fetch a web page as text for the agent to read.",
       "author": "kouji-dev",
-      "source": "github:kouji-dev/orrery-releases#web@0.5.0",
+      "source": "github:kouji-dev/orrery-releases#web@0.6.1",
       "repository": "https://github.com/kouji-dev/orrery-releases",
-      "version": "0.5.0",
+      "version": "0.6.1",
       "kinds": [
         "tools"
+      ],
+      "groups": [
+        "agent"
       ],
       "capabilities": [
         "net"
       ],
       "builtin": true,
+      "release": {
+        "tag": "harness-v0.6.1",
+        "lang": "rust"
+      },
       "added": "2026-11-13",
-      "updated": "2026-11-13"
+      "updated": "2026-12-28"
     },
     {
       "id": "workflows",
       "name": "Workflows",
       "description": "Multi-step workflows with parallel branches, checked for type errors before they run.",
       "author": "kouji-dev",
-      "source": "github:kouji-dev/orrery-releases#workflows@0.5.0",
+      "source": "github:kouji-dev/orrery-releases#workflows@0.6.1",
       "repository": "https://github.com/kouji-dev/orrery-releases",
-      "version": "0.5.0",
+      "version": "0.6.1",
       "kinds": [],
+      "groups": [],
       "capabilities": [],
       "builtin": true,
+      "release": {
+        "tag": "harness-v0.6.1",
+        "lang": "rust"
+      },
       "added": "2026-11-02",
-      "updated": "2026-11-13"
+      "updated": "2026-12-28"
     },
     {
       "id": "backlog",
