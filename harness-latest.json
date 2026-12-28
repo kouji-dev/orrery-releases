@@ -1,27 +1,32 @@
 {
-  "version": "0.5.0",
-  "tag": "harness-v0.5.0",
-  "pub_date": "2026-11-13T20:32:28Z",
+  "version": "0.6.1",
+  "tag": "harness-v0.6.1",
+  "pub_date": "2026-12-28T19:02:31Z",
   "targets": {
     "aarch64-apple-darwin": {
-      "url": "https://github.com/kouji-dev/orrery-releases/releases/download/harness-v0.5.0/orrery-0.5.0-aarch64-apple-darwin.tar.gz",
-      "sha256": "cfd71c90a7c318d6d6d9a7bd404847f7c0f7a736c5ae5eaf774a13a9f5b7ff59",
-      "size": 22628652
+      "url": "https://github.com/kouji-dev/orrery-releases/releases/download/harness-v0.6.1/orrery-0.6.1-aarch64-apple-darwin.tar.gz",
+      "sha256": "96bfef37b6597802d25c778420d3fc50710cc82cc4778da4b59983f2e5da1d40",
+      "size": 23774760
     },
     "aarch64-unknown-linux-musl": {
-      "url": "https://github.com/kouji-dev/orrery-releases/releases/download/harness-v0.5.0/orrery-0.5.0-aarch64-unknown-linux-musl.tar.gz",
-      "sha256": "e80b075e636651a022fb9aeadc448f6ef9275dba80249c8dfbfaffdce018eab4",
-      "size": 23086494
+      "url": "https://github.com/kouji-dev/orrery-releases/releases/download/harness-v0.6.1/orrery-0.6.1-aarch64-unknown-linux-musl.tar.gz",
+      "sha256": "cd7603d943109052fe19d224a5f2099e62c8df1af6e73128edc8da8fe2e8336b",
+      "size": 24418570
+    },
+    "none": {
+      "url": "https://github.com/kouji-dev/orrery-releases/releases/download/harness-v0.6.1/orrery-0.6.1-none.zip",
+      "sha256": "cfebe3f803b1fff9b9ee17d366a1133c9dcfe322a780e27f204d93eedc73ed3e",
+      "size": 703
     },
     "x86_64-pc-windows-msvc": {
-      "url": "https://github.com/kouji-dev/orrery-releases/releases/download/harness-v0.5.0/orrery-0.5.0-x86_64-pc-windows-msvc.zip",
-      "sha256": "967d93eb02fb7e33649844939f6eac894a7b438a3eb27ea7b62f1d26b2252646",
-      "size": 25873669
+      "url": "https://github.com/kouji-dev/orrery-releases/releases/download/harness-v0.6.1/orrery-0.6.1-x86_64-pc-windows-msvc.zip",
+      "sha256": "917c59990f79e9247ce9de430dcb9d705f5439a206e8637533f33c2157adcbeb",
+      "size": 27512230
     },
     "x86_64-unknown-linux-musl": {
-      "url": "https://github.com/kouji-dev/orrery-releases/releases/download/harness-v0.5.0/orrery-0.5.0-x86_64-unknown-linux-musl.tar.gz",
-      "sha256": "19671d499a2bba0fd5924797de47be3d8eb8a76fdcd18a1550222059b31e9c6e",
-      "size": 24700284
+      "url": "https://github.com/kouji-dev/orrery-releases/releases/download/harness-v0.6.1/orrery-0.6.1-x86_64-unknown-linux-musl.tar.gz",
+      "sha256": "e7c79ac8a616f681cdc92927c6edd36fa9e87f3621c6857df5ee2e0db090da83",
+      "size": 26135529
     }
   }
 }
