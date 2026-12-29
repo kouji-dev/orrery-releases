@@ -11,7 +11,9 @@ import sys
 
 REQUIRED = ("id", "name", "description", "author", "source", "repository", "version")
 LISTS = ("keywords", "capabilities", "groups")
-OPTIONAL = LISTS + ("kinds", "npm", "builtin", "added", "updated")
+OPTIONAL = LISTS + ("kinds", "npm", "builtin", "added", "updated", "release")
+# Where the listed version's zip is: the install downloads it by name, with no repository scan.
+RELEASE_KEYS = ("tag", "lang", "sums")
 # The lists an extension is shown in (decision 0144): Workspace, Orrery agent, or both.
 GROUPS = ("workspace", "agent")
 # Fixed set, mirrored by orrery-registry's `Kind`; a new one needs a release that reads it.
@@ -60,6 +62,12 @@ def check(doc):
         for key in ("added", "updated"):
             if key in e and not (isinstance(e[key], str) and DATE.fullmatch(e[key])):
                 problems.append(f"{where}: `{key}` must be YYYY-MM-DD, found {e[key]!r}")
+        if "release" in e:
+            r = e["release"]
+            if not (isinstance(r, dict) and set(r) <= set(RELEASE_KEYS)
+                    and all(isinstance(r.get(k), str) and r[k].strip() for k in ("tag", "lang"))
+                    and ("sums" not in r or (isinstance(r["sums"], str) and r["sums"].strip()))):
+                problems.append(f"{where}: `release` must be {{\"tag\": \"…\", \"lang\": \"…\"}}, with an optional `sums`; found {r!r}")
         extra = set(e) - set(REQUIRED) - set(OPTIONAL)
         if extra:
             problems.append(f"{where}: unknown keys {sorted(extra)} (allowed: {', '.join(REQUIRED + OPTIONAL)})")
@@ -101,6 +109,10 @@ def self_test():
     rich = dict(one, kinds=["client", "agents"], npm="orrery-ext-a", builtin=True,
                 added="2026-10-01", updated="2026-11-01")
     assert check({"schema": 1, "extensions": [rich]}) == [], check({"schema": 1, "extensions": [rich]})
+    released = dict(one, release={"tag": "harness-v0.6.1", "lang": "rust"})
+    assert check({"schema": 1, "extensions": [released]}) == []
+    for value in ["harness-v0.6.1", {"tag": "v1"}, {"tag": "v1", "lang": ""}, {"tag": "v1", "lang": "rust", "url": "x"}]:
+        assert any("`release`" in p for p in check({"schema": 1, "extensions": [dict(one, release=value)]})), value
     for field, value in [("kinds", ["toolbox"]), ("kinds", "client"), ("npm", ""), ("builtin", "yes"),
                          ("added", "11/01/2026"), ("updated", "2026-13-01"), ("updated", "2026-11-01\n")]:
         probs = check({"schema": 1, "extensions": [dict(one, **{field: value})]})
