@@ -676,9 +676,9 @@
       "name": "Changes",
       "description": "Every file the agent changed with its diff; agents and the terminal app can also stage, commit and push.",
       "author": "kouji-dev",
-      "source": "github:kouji-dev/orrery-releases#changes@0.2.3",
+      "source": "github:kouji-dev/orrery-releases#changes@0.2.4",
       "repository": "https://github.com/kouji-dev/orrery-releases",
-      "version": "0.2.3",
+      "version": "0.2.4",
       "kinds": [
         "ui"
       ],
@@ -692,7 +692,7 @@
       ],
       "builtin": false,
       "added": "2026-12-07",
-      "updated": "2026-12-18"
+      "updated": "2026-12-29"
     },
     {
       "id": "files",
