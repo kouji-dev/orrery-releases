@@ -1,6 +1,6 @@
 {
   "version": "0.30.21",
-  "notes": "Orrery v0.30.21",
+  "notes": "- A session that asks for a permission stays in Needs you until you answer. It left the list when another tool or a sub-agent of the same agent finished.\n- A notification comes for each new question, also when the last one still waits, at most every 10 seconds for one agent.\n- Esc and a failed reply end \"working\" for Claude Code. A failed reply needs you.\n- pi, and other agents that report their own status, show working, needs you and done.\n- Moving through a prompt with the arrows no longer counts as an answer.\n- Selecting text in a terminal copies it when you let go, and says \"Copied\". Esc clears the selection. Turn it off in Settings, Terminals, Copy on select.\n- New session has a New folder button beside the Folder field, and the choose-folder button is the height of the field.\n- The agent tag between a pane's switcher and its path is gone.\n- An extension you install, update or remove shows in the open sessions at once, with no restart.\n- Orrery looks for an update every hour, not only when it starts.\n- Orrery Desktop always opens: when its setup file does not read, it starts from your last good setup and says so.\n- Text pasted into or sent to an agent never presses keys and never answers its questions.\n- Orrery's own agent opens in the folder you pick, and Stop really ends it.\n- Turning error reports off really stops them.",
   "pub_date": "2026-12-29T13:17:58.824Z",
   "platforms": {
     "darwin-aarch64": {
