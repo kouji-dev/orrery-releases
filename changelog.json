@@ -1,5 +1,98 @@
 [
   {
+    "tag": "v0.30.21",
+    "channel": "beta",
+    "date": "December 29, 2026",
+    "ref": "daec93f",
+    "summary": "A session that needs you stays in Needs you, selecting text in a terminal copies it, and extensions you install show at once",
+    "commits": [
+      {
+        "type": "fix",
+        "hash": "daec93f",
+        "scope": "desktop",
+        "msg": "A session that asks for a permission stays in Needs you until you answer. It left the list when another tool or a sub-agent of the same agent finished."
+      },
+      {
+        "type": "feat",
+        "hash": "daec93f",
+        "scope": "desktop",
+        "msg": "A notification comes for each new question, also when the last one still waits, at most every 10 seconds for one agent."
+      },
+      {
+        "type": "fix",
+        "hash": "daec93f",
+        "scope": "desktop",
+        "msg": "Esc and a failed reply end \"working\" for Claude Code. A failed reply needs you."
+      },
+      {
+        "type": "feat",
+        "hash": "daec93f",
+        "scope": "desktop",
+        "msg": "pi, and other agents that report their own status, show working, needs you and done."
+      },
+      {
+        "type": "fix",
+        "hash": "daec93f",
+        "scope": "desktop",
+        "msg": "Moving through a prompt with the arrows no longer counts as an answer."
+      },
+      {
+        "type": "feat",
+        "hash": "daec93f",
+        "scope": "desktop",
+        "msg": "Selecting text in a terminal copies it when you let go, and says \"Copied\". Esc clears the selection. Turn it off in Settings, Terminals, Copy on select."
+      },
+      {
+        "type": "feat",
+        "hash": "daec93f",
+        "scope": "desktop",
+        "msg": "New session has a New folder button beside the Folder field, and the choose-folder button is the height of the field."
+      },
+      {
+        "type": "fix",
+        "hash": "daec93f",
+        "scope": "desktop",
+        "msg": "The agent tag between a pane's switcher and its path is gone."
+      },
+      {
+        "type": "fix",
+        "hash": "daec93f",
+        "scope": "desktop",
+        "msg": "An extension you install, update or remove shows in the open sessions at once, with no restart."
+      },
+      {
+        "type": "feat",
+        "hash": "daec93f",
+        "scope": "desktop",
+        "msg": "Orrery looks for an update every hour, not only when it starts."
+      },
+      {
+        "type": "fix",
+        "hash": "daec93f",
+        "scope": "desktop",
+        "msg": "Orrery Desktop always opens: when its setup file does not read, it starts from your last good setup and says so."
+      },
+      {
+        "type": "fix",
+        "hash": "daec93f",
+        "scope": "desktop",
+        "msg": "Text pasted into or sent to an agent never presses keys and never answers its questions."
+      },
+      {
+        "type": "fix",
+        "hash": "daec93f",
+        "scope": "desktop",
+        "msg": "Orrery's own agent opens in the folder you pick, and Stop really ends it."
+      },
+      {
+        "type": "fix",
+        "hash": "daec93f",
+        "scope": "desktop",
+        "msg": "Turning error reports off really stops them."
+      }
+    ]
+  },
+  {
     "tag": "v0.30.20",
     "channel": "beta",
     "date": "December 18, 2026",
